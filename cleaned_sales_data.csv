@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Region,City,Category,Product,Customer_Segment,Quantity,Unit_Price,Discount_%,Sales,Profit,Payment_Method,Month,Month_Name,Quarter,Year,Month_Num,Profit_Margin_%
+ORD-0001,2023-11-24,North,Delhi,Furniture,Table,Retail,8,46348,0,370784.0,91814.69,Online,11,Nov,Q4,2023,11,24.76
+ORD-0002,2023-02-17,South,Bangalore,Sports,Yoga Mat,Wholesale,1,11990,20,9592.0,1965.21,Debit Card,2,Feb,Q1,2023,2,20.49
+ORD-0003,2023-05-23,North,Chandigarh,Food,Coffee,Wholesale,9,154,15,1178.1,146.3,Debit Card,5,May,Q2,2023,5,12.42
+ORD-0004,2023-05-16,North,Jaipur,Sports,Cricket Bat,Wholesale,13,10799,20,112309.6,36092.14,Debit Card,5,May,Q2,2023,5,32.14
+ORD-0005,2023-04-09,North,Delhi,Clothing,Jacket,Wholesale,3,1127,10,3042.9,428.03,Cash on Delivery,4,Apr,Q2,2023,4,14.07
+ORD-0006,2023-12-10,East,Kolkata,Sports,Football,Wholesale,18,4922,20,70876.8,10979.09,Online,12,Dec,Q4,2023,12,15.49
+ORD-0007,2023-04-28,North,Lucknow,Food,Coffee,Corporate,3,372,15,948.6,188.68,Credit Card,4,Apr,Q2,2023,4,19.89
+ORD-0008,2023-03-15,East,Patna,Clothing,Saree,Retail,18,3809,5,65133.9,22753.32,Debit Card,3,Mar,Q1,2023,3,34.93
+ORD-0009,2023-09-10,North,Delhi,Electronics,Mobile Phone,Corporate,6,60333,15,307698.3,71471.73,Online,9,Sep,Q3,2023,9,23.23
+ORD-0010,2023-12-15,North,Lucknow,Furniture,Chair,Retail,10,31735,10,285615.0,97957.95,Debit Card,12,Dec,Q4,2023,12,34.3
+ORD-0011,2023-02-24,East,Patna,Clothing,Jacket,Wholesale,6,4644,15,23684.4,2483.76,UPI,2,Feb,Q1,2023,2,10.49
+ORD-0012,2023-05-03,North,Chandigarh,Sports,Cricket Bat,Corporate,3,2560,5,7296.0,1932.99,Cash on Delivery,5,May,Q2,2023,5,26.49
+ORD-0013,2023-05-16,Central,Raipur,Clothing,Saree,Wholesale,7,3568,15,21229.6,6897.57,Online,5,May,Q2,2023,5,32.49
+ORD-0014,2023-05-07,South,Chennai,Furniture,Chair,Retail,19,40564,0,770716.0,213457.69,Cash on Delivery,5,May,Q2,2023,5,27.7
+ORD-0015,2023-02-04,North,Lucknow,Electronics,Smart Watch,Retail,8,41500,20,265600.0,64820.45,Credit Card,2,Feb,Q1,2023,2,24.41
+ORD-0016,2023-07-28,South,Chennai,Electronics,Headphones,Corporate,12,60519,0,726228.0,194876.85,Online,7,Jul,Q3,2023,7,26.83
+ORD-0017,2023-02-01,West,Ahmedabad,Electronics,Mobile Phone,Retail,7,29931,5,199041.15,33764.6,Online,2,Feb,Q1,2023,2,16.96
+ORD-0018,2023-08-15,Central,Bhopal,Electronics,Smart Watch,Wholesale,1,17224,15,14640.4,2246.38,Online,8,Aug,Q3,2023,8,15.34
+ORD-0019,2023-03-26,West,Mumbai,Food,Coffee,Wholesale,15,798,20,9576.0,2542.12,Cash on Delivery,3,Mar,Q1,2023,3,26.55
+ORD-0020,2023-04-08,East,Patna,Electronics,Smart Watch,Corporate,18,12989,15,198731.7,44856.25,Cash on Delivery,4,Apr,Q2,2023,4,22.57
+ORD-0021,2023-01-30,Central,Bhopal,Clothing,T-Shirt,Retail,20,2226,5,42294.0,10350.6,Debit Card,1,Jan,Q1,2023,1,24.47
+ORD-0022,2023-02-11,West,Ahmedabad,Furniture,Table,Retail,11,27938,10,276586.2,59274.12,Online,2,Feb,Q1,2023,2,21.43
+ORD-0023,2023-08-23,Central,Bhopal,Electronics,Smart Watch,Wholesale,7,71307,0,499149.0,159636.62,UPI,8,Aug,Q3,2023,8,31.98
+ORD-0024,2023-03-22,West,Ahmedabad,Sports,Yoga Mat,Retail,1,14887,5,14142.65,2349.33,Debit Card,3,Mar,Q1,2023,3,16.61
+ORD-0025,2023-03-21,East,Bhubaneswar,Sports,Football,Wholesale,11,4614,0,50754.0,6246.53,UPI,3,Mar,Q1,2023,3,12.31
+ORD-0026,2023-01-23,North,Lucknow,Clothing,Jacket,Corporate,6,4819,0,28914.0,3700.08,Cash on Delivery,1,Jan,Q1,2023,1,12.8
+ORD-0027,2023-10-07,North,Lucknow,Sports,Yoga Mat,Retail,5,6474,0,32370.0,10511.55,Cash on Delivery,10,Oct,Q4,2023,10,32.47
+ORD-0028,2023-12-08,North,Lucknow,Sports,Gym Dumbbells,Retail,20,13783,5,261877.0,83893.36,Cash on Delivery,12,Dec,Q4,2023,12,32.04
+ORD-0029,2023-06-20,West,Pune,Furniture,Table,Retail,4,32847,15,111679.8,20930.43,Cash on Delivery,6,Jun,Q2,2023,6,18.74
+ORD-0030,2023-01-13,South,Kochi,Furniture,Sofa,Retail,3,44040,20,105696.0,19319.9,Online,1,Jan,Q1,2023,1,18.28
+ORD-0031,2023-05-14,South,Hyderabad,Electronics,Laptop,Corporate,20,61959,15,1053303.0,264960.7,Online,5,May,Q2,2023,5,25.16
+ORD-0032,2023-07-17,Central,Nagpur,Furniture,Chair,Retail,14,37287,5,495917.1,94747.62,UPI,7,Jul,Q3,2023,7,19.11
+ORD-0033,2023-11-16,East,Kolkata,Furniture,Bookshelf,Wholesale,10,28371,20,226968.0,29919.36,Credit Card,11,Nov,Q4,2023,11,13.18
+ORD-0034,2023-12-13,South,Hyderabad,Food,Juice,Wholesale,1,490,20,392.0,98.65,Credit Card,12,Dec,Q4,2023,12,25.17
+ORD-0035,2023-08-15,West,Pune,Sports,Gym Dumbbells,Retail,6,10870,20,52176.0,9589.8,UPI,8,Aug,Q3,2023,8,18.38
+ORD-0036,2023-04-26,South,Bangalore,Electronics,Laptop,Corporate,8,67277,20,430572.8,63986.91,Credit Card,4,Apr,Q2,2023,4,14.86
+ORD-0037,2023-09-11,West,Pune,Clothing,T-Shirt,Corporate,4,2092,20,6694.4,1446.91,Cash on Delivery,9,Sep,Q3,2023,9,21.61
+ORD-0038,2023-03-04,West,Pune,Food,Juice,Corporate,18,884,20,12729.6,2631.02,Credit Card,3,Mar,Q1,2023,3,20.67
+ORD-0039,2023-03-23,West,Surat,Furniture,Table,Wholesale,9,43074,15,329516.1,39334.61,Cash on Delivery,3,Mar,Q1,2023,3,11.94
+ORD-0040,2023-05-20,East,Bhubaneswar,Sports,Cricket Bat,Wholesale,5,3003,5,14264.25,1655.47,UPI,5,May,Q2,2023,5,11.61
+ORD-0041,2023-10-05,West,Surat,Electronics,Mobile Phone,Wholesale,14,56049,0,784686.0,263407.65,Credit Card,10,Oct,Q4,2023,10,33.57
+ORD-0042,2023-08-03,Central,Nagpur,Food,Tea,Wholesale,9,448,15,3427.2,963.2,Cash on Delivery,8,Aug,Q3,2023,8,28.1
+ORD-0043,2023-11-15,Central,Bhopal,Food,Juice,Wholesale,19,488,15,7881.2,1146.18,Credit Card,11,Nov,Q4,2023,11,14.54
+ORD-0044,2023-06-17,South,Kochi,Furniture,Sofa,Corporate,13,18532,15,204778.6,21470.18,Online,6,Jun,Q2,2023,6,10.48
+ORD-0045,2023-06-29,South,Chennai,Electronics,Laptop,Retail,8,31130,5,236588.0,51668.52,Debit Card,6,Jun,Q2,2023,6,21.84
+ORD-0046,2023-04-22,West,Ahmedabad,Furniture,Table,Corporate,20,22384,0,447680.0,148729.05,Credit Card,4,Apr,Q2,2023,4,33.22
+ORD-0047,2023-07-23,South,Chennai,Sports,Football,Corporate,4,1172,10,4219.2,983.86,UPI,7,Jul,Q3,2023,7,23.32
+ORD-0048,2023-02-05,Central,Indore,Electronics,Headphones,Wholesale,16,18833,15,256128.8,70903.41,Cash on Delivery,2,Feb,Q1,2023,2,27.68
+ORD-0049,2023-09-25,East,Guwahati,Food,Chips,Retail,19,900,10,15390.0,4931.08,Credit Card,9,Sep,Q3,2023,9,32.04
+ORD-0050,2023-10-19,Central,Raipur,Furniture,Chair,Corporate,16,33952,10,488908.8,90489.54,UPI,10,Oct,Q4,2023,10,18.51
+ORD-0051,2023-10-12,North,Chandigarh,Electronics,Mobile Phone,Retail,14,69038,15,821552.2,174204.92,Online,10,Oct,Q4,2023,10,21.2
+ORD-0052,2023-05-31,South,Kochi,Clothing,Jacket,Corporate,19,4176,15,67442.4,23548.04,UPI,5,May,Q2,2023,5,34.92
+ORD-0053,2023-06-30,West,Ahmedabad,Furniture,Sofa,Corporate,8,22679,20,145145.6,49018.48,Cash on Delivery,6,Jun,Q2,2023,6,33.77
+ORD-0054,2023-04-09,South,Kochi,Furniture,Bookshelf,Retail,17,14721,10,225231.3,32627.09,Debit Card,4,Apr,Q2,2023,4,14.49
+ORD-0055,2023-03-06,East,Kolkata,Electronics,Smart Watch,Wholesale,10,21551,20,172408.0,29496.39,Credit Card,3,Mar,Q1,2023,3,17.11
+ORD-0056,2023-06-24,South,Chennai,Furniture,Bed,Corporate,4,34227,0,136908.0,18883.96,UPI,6,Jun,Q2,2023,6,13.79
+ORD-0057,2023-02-13,South,Chennai,Sports,Gym Dumbbells,Wholesale,20,7753,10,139554.0,43965.32,UPI,2,Feb,Q1,2023,2,31.5
+ORD-0058,2023-10-19,Central,Bhopal,Sports,Cricket Bat,Retail,7,3073,5,20435.45,2931.53,Cash on Delivery,10,Oct,Q4,2023,10,14.35
+ORD-0059,2023-01-02,West,Surat,Sports,Gym Dumbbells,Retail,10,5132,15,43622.0,5138.45,UPI,1,Jan,Q1,2023,1,11.78
+ORD-0060,2023-11-17,Central,Nagpur,Food,Biscuits,Wholesale,18,896,0,16128.0,1853.26,Debit Card,11,Nov,Q4,2023,11,11.49
+ORD-0061,2023-10-19,East,Guwahati,Electronics,Headphones,Retail,10,57757,15,490934.5,58966.37,Credit Card,10,Oct,Q4,2023,10,12.01
+ORD-0062,2023-06-15,Central,Indore,Electronics,Laptop,Corporate,8,7719,5,58664.4,12766.85,Credit Card,6,Jun,Q2,2023,6,21.76
+ORD-0063,2023-05-23,South,Kochi,Food,Biscuits,Wholesale,16,378,0,6048.0,1901.69,Credit Card,5,May,Q2,2023,5,31.44
+ORD-0064,2023-12-22,West,Ahmedabad,Food,Juice,Wholesale,2,308,0,616.0,211.01,Debit Card,12,Dec,Q4,2023,12,34.25
+ORD-0065,2023-01-01,Central,Raipur,Food,Biscuits,Retail,7,824,15,4902.8,1421.8,UPI,1,Jan,Q1,2023,1,29.0
+ORD-0066,2023-10-09,South,Hyderabad,Food,Chips,Wholesale,4,212,20,678.4,70.16,Online,10,Oct,Q4,2023,10,10.34
+ORD-0067,2023-04-26,North,Jaipur,Electronics,Mobile Phone,Retail,16,43254,15,588254.4,202983.74,Credit Card,4,Apr,Q2,2023,4,34.51
+ORD-0068,2023-10-10,South,Kochi,Clothing,Saree,Corporate,17,871,15,12585.95,2328.01,UPI,10,Oct,Q4,2023,10,18.5
+ORD-0069,2023-01-02,East,Bhubaneswar,Sports,Yoga Mat,Corporate,16,6154,10,88617.6,21089.16,Credit Card,1,Jan,Q1,2023,1,23.8
+ORD-0070,2023-08-22,East,Patna,Clothing,Saree,Wholesale,13,3665,15,40498.25,11189.95,Credit Card,8,Aug,Q3,2023,8,27.63
+ORD-0071,2023-12-06,South,Kochi,Electronics,Mobile Phone,Retail,17,48515,15,701041.75,72794.0,Credit Card,12,Dec,Q4,2023,12,10.38
+ORD-0072,2023-12-02,South,Chennai,Food,Coffee,Wholesale,11,922,20,8113.6,1582.17,Credit Card,12,Dec,Q4,2023,12,19.5
+ORD-0073,2023-10-05,North,Delhi,Clothing,Jacket,Corporate,8,3855,0,30840.0,6504.76,UPI,10,Oct,Q4,2023,10,21.09
+ORD-0074,2023-01-15,North,Lucknow,Electronics,Tablet,Retail,12,54131,15,552136.2,133330.96,Cash on Delivery,1,Jan,Q1,2023,1,24.15
+ORD-0075,2023-03-31,North,Jaipur,Sports,Football,Retail,16,4661,15,63389.6,10385.22,Credit Card,3,Mar,Q1,2023,3,16.38
+ORD-0076,2023-05-28,Central,Nagpur,Electronics,Headphones,Wholesale,12,44210,10,477468.0,71526.74,Credit Card,5,May,Q2,2023,5,14.98
+ORD-0077,2023-02-24,South,Kochi,Sports,Badminton Set,Corporate,19,11284,15,182236.6,30728.75,Online,2,Feb,Q1,2023,2,16.86
+ORD-0078,2023-11-07,West,Ahmedabad,Clothing,Saree,Corporate,12,1857,5,21169.8,5441.95,Online,11,Nov,Q4,2023,11,25.71
+ORD-0079,2023-06-08,West,Mumbai,Sports,Badminton Set,Corporate,5,7307,5,34708.25,5213.13,UPI,6,Jun,Q2,2023,6,15.02
+ORD-0080,2023-09-29,Central,Indore,Clothing,Jacket,Retail,16,3074,5,46724.8,13481.87,Credit Card,9,Sep,Q3,2023,9,28.85
+ORD-0081,2023-10-13,East,Kolkata,Food,Biscuits,Corporate,9,427,10,3458.7,851.32,UPI,10,Oct,Q4,2023,10,24.61
+ORD-0082,2023-02-25,South,Kochi,Electronics,Smart Watch,Wholesale,18,47992,15,734277.6,240363.5,Credit Card,2,Feb,Q1,2023,2,32.73
+ORD-0083,2023-03-01,South,Chennai,Electronics,Tablet,Wholesale,16,20220,5,307344.0,60596.39,Debit Card,3,Mar,Q1,2023,3,19.72
+ORD-0084,2023-08-03,Central,Nagpur,Food,Biscuits,Retail,16,756,5,11491.2,2422.87,UPI,8,Aug,Q3,2023,8,21.08
+ORD-0085,2023-02-20,East,Bhubaneswar,Electronics,Headphones,Corporate,9,29878,5,255456.9,66527.65,Online,2,Feb,Q1,2023,2,26.04
+ORD-0086,2023-01-26,East,Patna,Clothing,Saree,Retail,7,4840,5,32186.0,5862.35,Debit Card,1,Jan,Q1,2023,1,18.21
+ORD-0087,2023-01-02,East,Patna,Clothing,Saree,Retail,9,1200,5,10260.0,1064.12,Debit Card,1,Jan,Q1,2023,1,10.37
+ORD-0088,2023-06-15,North,Chandigarh,Furniture,Chair,Wholesale,5,9448,15,40154.0,8515.41,Debit Card,6,Jun,Q2,2023,6,21.21
+ORD-0089,2023-10-31,North,Jaipur,Sports,Football,Wholesale,20,11040,0,220800.0,25437.56,Credit Card,10,Oct,Q4,2023,10,11.52
+ORD-0090,2023-08-07,North,Jaipur,Food,Biscuits,Corporate,3,179,20,429.6,110.95,UPI,8,Aug,Q3,2023,8,25.83
+ORD-0091,2023-07-15,Central,Indore,Food,Juice,Retail,20,167,20,2672.0,748.72,Credit Card,7,Jul,Q3,2023,7,28.02
+ORD-0092,2023-08-20,South,Kochi,Furniture,Bed,Retail,13,22483,10,263051.1,50920.18,Credit Card,8,Aug,Q3,2023,8,19.36
+ORD-0093,2023-02-04,North,Delhi,Electronics,Headphones,Corporate,4,53843,20,172297.6,41423.93,Online,2,Feb,Q1,2023,2,24.04
+ORD-0094,2023-07-30,East,Guwahati,Electronics,Tablet,Wholesale,20,45953,5,873107.0,121084.7,Cash on Delivery,7,Jul,Q3,2023,7,13.87
+ORD-0095,2023-02-25,East,Bhubaneswar,Electronics,Tablet,Corporate,19,34643,20,526573.6,133430.23,Debit Card,2,Feb,Q1,2023,2,25.34
+ORD-0096,2023-01-14,Central,Indore,Electronics,Mobile Phone,Wholesale,9,45499,5,389016.45,93978.7,Online,1,Jan,Q1,2023,1,24.16
+ORD-0097,2023-03-14,North,Delhi,Sports,Football,Corporate,13,6562,10,76775.4,21527.74,Debit Card,3,Mar,Q1,2023,3,28.04
+ORD-0098,2023-02-13,North,Chandigarh,Clothing,Saree,Wholesale,2,2529,15,4299.3,1082.43,UPI,2,Feb,Q1,2023,2,25.18
+ORD-0099,2023-04-21,Central,Bhopal,Furniture,Bed,Corporate,4,36533,0,146132.0,22669.4,Online,4,Apr,Q2,2023,4,15.51
+ORD-0100,2023-01-04,South,Hyderabad,Clothing,Jeans,Wholesale,9,2987,15,22850.55,3288.74,Debit Card,1,Jan,Q1,2023,1,14.39
+ORD-0101,2023-12-27,South,Hyderabad,Electronics,Headphones,Corporate,2,62176,10,111916.8,27300.96,Credit Card,12,Dec,Q4,2023,12,24.39
+ORD-0102,2023-12-30,West,Ahmedabad,Electronics,Headphones,Retail,1,47568,10,42811.2,5224.36,Cash on Delivery,12,Dec,Q4,2023,12,12.2
+ORD-0103,2023-08-12,Central,Raipur,Sports,Cricket Bat,Corporate,13,13265,5,163822.75,19510.44,Online,8,Aug,Q3,2023,8,11.91
+ORD-0104,2023-09-29,Central,Nagpur,Furniture,Sofa,Corporate,5,11597,5,55085.75,13804.47,Online,9,Sep,Q3,2023,9,25.06
+ORD-0105,2023-04-01,West,Surat,Sports,Yoga Mat,Wholesale,15,2973,15,37905.75,4437.69,UPI,4,Apr,Q2,2023,4,11.71
+ORD-0106,2023-05-21,Central,Bhopal,Furniture,Bookshelf,Retail,3,31616,10,85363.2,26285.39,Online,5,May,Q2,2023,5,30.79
+ORD-0107,2023-11-11,Central,Raipur,Food,Juice,Corporate,18,717,10,11615.4,2918.39,Cash on Delivery,11,Nov,Q4,2023,11,25.13
+ORD-0108,2023-02-01,West,Mumbai,Furniture,Chair,Corporate,17,18236,15,263510.2,60875.37,Cash on Delivery,2,Feb,Q1,2023,2,23.1
+ORD-0109,2023-07-06,East,Bhubaneswar,Food,Chips,Wholesale,11,387,20,3405.6,918.13,UPI,7,Jul,Q3,2023,7,26.96
+ORD-0110,2023-12-03,Central,Nagpur,Furniture,Chair,Corporate,19,22331,15,360645.65,47691.03,Online,12,Dec,Q4,2023,12,13.22
+ORD-0111,2023-06-08,Central,Raipur,Furniture,Table,Retail,17,35324,10,540457.2,95777.94,UPI,6,Jun,Q2,2023,6,17.72
+ORD-0112,2023-09-06,South,Bangalore,Clothing,Jeans,Wholesale,3,1128,20,2707.2,296.27,Debit Card,9,Sep,Q3,2023,9,10.94
+ORD-0113,2023-03-09,Central,Raipur,Clothing,Jeans,Corporate,6,3885,5,22144.5,7582.21,UPI,3,Mar,Q1,2023,3,34.24
+ORD-0114,2023-08-18,South,Bangalore,Furniture,Bed,Corporate,7,30874,10,194506.2,57288.11,Debit Card,8,Aug,Q3,2023,8,29.45
+ORD-0115,2023-08-03,South,Bangalore,Sports,Football,Wholesale,9,2180,20,15696.0,4909.58,Online,8,Aug,Q3,2023,8,31.28
+ORD-0116,2023-03-24,East,Guwahati,Sports,Football,Wholesale,14,6227,0,87178.0,17760.27,Debit Card,3,Mar,Q1,2023,3,20.37
+ORD-0117,2023-07-11,South,Kochi,Electronics,Tablet,Retail,8,8694,10,62596.8,18644.15,Online,7,Jul,Q3,2023,7,29.78
+ORD-0118,2023-05-27,West,Pune,Food,Chips,Corporate,20,312,5,5928.0,1406.13,Debit Card,5,May,Q2,2023,5,23.72
+ORD-0119,2023-09-28,West,Mumbai,Furniture,Table,Retail,10,17626,20,141008.0,30214.97,Credit Card,9,Sep,Q3,2023,9,21.43
+ORD-0120,2023-11-02,Central,Bhopal,Sports,Yoga Mat,Wholesale,8,10573,10,76125.6,12190.83,Cash on Delivery,11,Nov,Q4,2023,11,16.01
+ORD-0121,2023-12-07,North,Lucknow,Electronics,Smart Watch,Wholesale,18,71496,15,1093888.8,121294.34,UPI,12,Dec,Q4,2023,12,11.09
+ORD-0122,2023-05-10,North,Lucknow,Electronics,Tablet,Corporate,8,18587,20,118956.8,21963.8,Cash on Delivery,5,May,Q2,2023,5,18.46
+ORD-0123,2023-12-17,West,Surat,Clothing,Jeans,Wholesale,3,602,5,1715.7,551.51,UPI,12,Dec,Q4,2023,12,32.14
+ORD-0124,2023-09-21,West,Surat,Furniture,Chair,Wholesale,7,5132,10,32331.6,5441.54,Credit Card,9,Sep,Q3,2023,9,16.83
+ORD-0125,2023-07-24,West,Surat,Furniture,Table,Retail,16,36031,0,576496.0,162439.47,Credit Card,7,Jul,Q3,2023,7,28.18
+ORD-0126,2023-11-05,South,Hyderabad,Furniture,Chair,Wholesale,3,22086,15,56319.3,7978.26,UPI,11,Nov,Q4,2023,11,14.17
+ORD-0127,2023-08-17,North,Lucknow,Sports,Gym Dumbbells,Corporate,9,7155,10,57955.5,13229.59,Cash on Delivery,8,Aug,Q3,2023,8,22.83
+ORD-0128,2023-01-16,South,Kochi,Electronics,Mobile Phone,Corporate,3,35932,0,107796.0,27086.3,Credit Card,1,Jan,Q1,2023,1,25.13
+ORD-0129,2023-07-09,East,Guwahati,Electronics,Smart Watch,Retail,5,74397,10,334786.5,54370.3,Online,7,Jul,Q3,2023,7,16.24
+ORD-0130,2023-04-06,West,Surat,Sports,Cricket Bat,Retail,9,5178,15,39611.7,5943.52,Online,4,Apr,Q2,2023,4,15.0
+ORD-0131,2023-08-20,South,Kochi,Electronics,Tablet,Corporate,12,13511,5,154025.4,42811.71,Cash on Delivery,8,Aug,Q3,2023,8,27.8
+ORD-0132,2023-07-05,Central,Nagpur,Electronics,Mobile Phone,Corporate,5,36029,20,144116.0,27703.1,Cash on Delivery,7,Jul,Q3,2023,7,19.22
+ORD-0133,2023-11-10,North,Delhi,Furniture,Bed,Wholesale,16,28832,0,461312.0,60584.89,Online,11,Nov,Q4,2023,11,13.13
+ORD-0134,2023-08-19,West,Ahmedabad,Clothing,Saree,Corporate,19,1357,0,25783.0,7937.24,Cash on Delivery,8,Aug,Q3,2023,8,30.78
+ORD-0135,2023-06-05,South,Bangalore,Furniture,Table,Corporate,12,7168,20,68812.8,11602.72,UPI,6,Jun,Q2,2023,6,16.86
+ORD-0136,2023-11-11,Central,Bhopal,Sports,Football,Corporate,19,12306,20,187051.2,34493.16,Online,11,Nov,Q4,2023,11,18.44
+ORD-0137,2023-01-15,North,Delhi,Sports,Badminton Set,Corporate,7,996,15,5926.2,1909.71,UPI,1,Jan,Q1,2023,1,32.22
+ORD-0138,2023-11-25,East,Guwahati,Clothing,Shoes,Wholesale,10,897,15,7624.5,1554.68,Cash on Delivery,11,Nov,Q4,2023,11,20.39
+ORD-0139,2023-06-24,Central,Nagpur,Furniture,Sofa,Wholesale,12,26283,0,315396.0,56701.57,Online,6,Jun,Q2,2023,6,17.98
+ORD-0140,2023-05-17,West,Pune,Clothing,T-Shirt,Corporate,2,3446,5,6547.4,1986.28,UPI,5,May,Q2,2023,5,30.34
+ORD-0141,2023-04-08,South,Kochi,Sports,Gym Dumbbells,Retail,16,6942,20,88857.6,19042.86,Cash on Delivery,4,Apr,Q2,2023,4,21.43
+ORD-0142,2023-10-26,East,Kolkata,Electronics,Tablet,Wholesale,16,66680,0,1066880.0,221625.05,UPI,10,Oct,Q4,2023,10,20.77
+ORD-0143,2023-07-26,East,Kolkata,Food,Biscuits,Wholesale,19,616,0,11704.0,2300.86,Debit Card,7,Jul,Q3,2023,7,19.66
+ORD-0144,2023-05-24,Central,Bhopal,Clothing,T-Shirt,Corporate,13,3077,5,38000.95,5691.19,Credit Card,5,May,Q2,2023,5,14.98
+ORD-0145,2023-09-14,North,Delhi,Electronics,Mobile Phone,Corporate,11,67094,20,590427.2,79675.34,UPI,9,Sep,Q3,2023,9,13.49
+ORD-0146,2023-03-25,West,Ahmedabad,Sports,Badminton Set,Retail,17,9722,10,148746.6,32534.32,UPI,3,Mar,Q1,2023,3,21.87
+ORD-0147,2023-06-19,North,Jaipur,Sports,Badminton Set,Corporate,1,13216,20,10572.8,2584.08,Online,6,Jun,Q2,2023,6,24.44
+ORD-0148,2023-10-26,West,Pune,Sports,Yoga Mat,Wholesale,13,11977,0,155701.0,22996.43,UPI,10,Oct,Q4,2023,10,14.77
+ORD-0149,2023-08-03,South,Kochi,Clothing,Shoes,Corporate,17,810,5,13081.5,3142.46,Credit Card,8,Aug,Q3,2023,8,24.02
+ORD-0150,2023-09-27,West,Ahmedabad,Clothing,Shoes,Retail,18,4775,10,77355.0,19533.62,Cash on Delivery,9,Sep,Q3,2023,9,25.25
+ORD-0151,2023-05-23,Central,Indore,Clothing,Jacket,Corporate,10,4305,20,34440.0,11483.16,UPI,5,May,Q2,2023,5,33.34
+ORD-0152,2023-05-28,North,Jaipur,Food,Coffee,Corporate,5,781,10,3514.5,1163.31,UPI,5,May,Q2,2023,5,33.1
+ORD-0153,2023-09-03,South,Bangalore,Sports,Badminton Set,Retail,18,12638,20,181987.2,29085.29,Debit Card,9,Sep,Q3,2023,9,15.98
+ORD-0154,2023-04-26,South,Chennai,Electronics,Headphones,Retail,11,66918,0,736098.0,251104.88,Credit Card,4,Apr,Q2,2023,4,34.11
+ORD-0155,2023-12-01,West,Surat,Clothing,Jacket,Corporate,11,784,5,8192.8,1915.38,Online,12,Dec,Q4,2023,12,23.38
+ORD-0156,2023-03-31,West,Pune,Electronics,Headphones,Wholesale,16,29420,20,376576.0,94406.0,UPI,3,Mar,Q1,2023,3,25.07
+ORD-0157,2023-08-21,Central,Raipur,Clothing,Saree,Corporate,15,1879,15,23957.25,6278.51,Cash on Delivery,8,Aug,Q3,2023,8,26.21
+ORD-0158,2023-01-08,East,Bhubaneswar,Sports,Football,Retail,6,1921,15,9797.1,2618.9,Cash on Delivery,1,Jan,Q1,2023,1,26.73
+ORD-0159,2023-09-02,East,Patna,Electronics,Tablet,Retail,13,35870,20,373048.0,104722.27,UPI,9,Sep,Q3,2023,9,28.07
+ORD-0160,2023-12-01,East,Patna,Electronics,Laptop,Corporate,15,45213,10,610375.5,166371.63,UPI,12,Dec,Q4,2023,12,27.26
+ORD-0161,2023-07-08,Central,Nagpur,Clothing,Jeans,Corporate,16,4027,20,51545.6,16917.23,Cash on Delivery,7,Jul,Q3,2023,7,32.82
+ORD-0162,2023-05-07,Central,Bhopal,Sports,Gym Dumbbells,Retail,17,1511,20,20549.6,6693.46,Debit Card,5,May,Q2,2023,5,32.57
+ORD-0163,2023-10-02,South,Bangalore,Furniture,Bookshelf,Wholesale,15,48983,0,734745.0,238588.11,Online,10,Oct,Q4,2023,10,32.47
+ORD-0164,2023-08-21,South,Kochi,Food,Juice,Retail,2,876,0,1752.0,348.63,Cash on Delivery,8,Aug,Q3,2023,8,19.9
+ORD-0165,2023-10-24,North,Delhi,Food,Coffee,Retail,3,533,10,1439.1,291.01,Credit Card,10,Oct,Q4,2023,10,20.22
+ORD-0166,2023-07-11,West,Surat,Food,Chips,Corporate,3,930,0,2790.0,403.49,Credit Card,7,Jul,Q3,2023,7,14.46
+ORD-0167,2023-09-28,South,Bangalore,Electronics,Laptop,Wholesale,10,65686,5,624017.0,101014.63,Cash on Delivery,9,Sep,Q3,2023,9,16.19
+ORD-0168,2023-05-22,South,Chennai,Electronics,Headphones,Corporate,20,7050,20,112800.0,12226.85,Online,5,May,Q2,2023,5,10.84
+ORD-0169,2023-05-06,North,Jaipur,Food,Tea,Corporate,18,565,5,9661.5,2936.58,Debit Card,5,May,Q2,2023,5,30.39
+ORD-0170,2023-06-13,Central,Indore,Clothing,Jacket,Corporate,5,2110,0,10550.0,2523.34,Cash on Delivery,6,Jun,Q2,2023,6,23.92
+ORD-0171,2023-11-17,West,Surat,Electronics,Tablet,Retail,13,73742,5,910713.7,159349.51,Debit Card,11,Nov,Q4,2023,11,17.5
+ORD-0172,2023-08-31,South,Bangalore,Furniture,Table,Retail,15,29045,20,348540.0,46538.17,UPI,8,Aug,Q3,2023,8,13.35
+ORD-0173,2023-04-15,East,Kolkata,Food,Coffee,Retail,3,324,20,777.6,194.97,Cash on Delivery,4,Apr,Q2,2023,4,25.07
+ORD-0174,2023-10-28,Central,Nagpur,Food,Tea,Wholesale,11,244,0,2684.0,769.56,Cash on Delivery,10,Oct,Q4,2023,10,28.67
+ORD-0175,2023-12-23,Central,Nagpur,Food,Tea,Wholesale,18,527,10,8537.4,1512.02,Debit Card,12,Dec,Q4,2023,12,17.71
+ORD-0176,2023-09-12,West,Mumbai,Food,Coffee,Retail,7,96,5,638.4,182.14,UPI,9,Sep,Q3,2023,9,28.53
+ORD-0177,2023-10-11,Central,Raipur,Furniture,Table,Corporate,7,26893,5,178838.45,40207.42,UPI,10,Oct,Q4,2023,10,22.48
+ORD-0178,2023-05-12,West,Surat,Food,Tea,Corporate,12,609,5,6942.6,2285.68,Online,5,May,Q2,2023,5,32.92
+ORD-0179,2023-09-26,North,Delhi,Electronics,Laptop,Wholesale,14,23021,0,322294.0,49852.41,UPI,9,Sep,Q3,2023,9,15.47
+ORD-0180,2023-01-31,Central,Raipur,Food,Biscuits,Corporate,1,62,20,49.6,13.92,UPI,1,Jan,Q1,2023,1,28.06
+ORD-0181,2023-01-09,Central,Raipur,Clothing,T-Shirt,Wholesale,4,1519,20,4860.8,792.82,UPI,1,Jan,Q1,2023,1,16.31
+ORD-0182,2023-07-23,North,Lucknow,Food,Chips,Corporate,19,750,0,14250.0,3753.93,Online,7,Jul,Q3,2023,7,26.34
+ORD-0183,2023-02-17,West,Surat,Food,Juice,Corporate,16,225,15,3060.0,952.68,UPI,2,Feb,Q1,2023,2,31.13
+ORD-0184,2023-10-17,North,Delhi,Clothing,Jeans,Corporate,19,2520,10,43092.0,13997.48,Online,10,Oct,Q4,2023,10,32.48
+ORD-0185,2023-04-02,East,Kolkata,Clothing,Saree,Wholesale,5,930,5,4417.5,1067.59,Debit Card,4,Apr,Q2,2023,4,24.17
+ORD-0186,2023-06-19,West,Pune,Electronics,Smart Watch,Corporate,12,12038,0,144456.0,26745.77,Debit Card,6,Jun,Q2,2023,6,18.51
+ORD-0187,2023-07-23,East,Kolkata,Furniture,Bed,Corporate,16,38243,5,581293.6,156904.93,Credit Card,7,Jul,Q3,2023,7,26.99
+ORD-0188,2023-02-13,Central,Indore,Clothing,T-Shirt,Wholesale,3,1563,5,4454.55,1269.16,UPI,2,Feb,Q1,2023,2,28.49
+ORD-0189,2023-02-24,North,Delhi,Furniture,Bed,Corporate,12,10683,15,108966.6,23123.9,Debit Card,2,Feb,Q1,2023,2,21.22
+ORD-0190,2023-07-28,North,Delhi,Electronics,Tablet,Retail,18,17198,15,263129.4,51823.31,Debit Card,7,Jul,Q3,2023,7,19.69
+ORD-0191,2023-05-05,Central,Nagpur,Food,Tea,Wholesale,5,554,0,2770.0,392.79,Credit Card,5,May,Q2,2023,5,14.18
+ORD-0192,2023-06-03,West,Mumbai,Furniture,Sofa,Wholesale,8,32006,10,230443.2,23434.19,UPI,6,Jun,Q2,2023,6,10.17
+ORD-0193,2023-11-14,West,Ahmedabad,Food,Coffee,Retail,14,667,5,8871.1,1949.45,Credit Card,11,Nov,Q4,2023,11,21.98
+ORD-0194,2023-06-13,East,Guwahati,Sports,Football,Corporate,11,2365,20,20812.0,3120.76,Cash on Delivery,6,Jun,Q2,2023,6,15.0
+ORD-0195,2023-12-16,Central,Bhopal,Food,Tea,Retail,15,739,5,10530.75,2720.45,UPI,12,Dec,Q4,2023,12,25.83
+ORD-0196,2023-12-04,South,Kochi,Food,Biscuits,Wholesale,15,568,15,7242.0,1708.47,Debit Card,12,Dec,Q4,2023,12,23.59
+ORD-0197,2023-11-01,North,Delhi,Clothing,Jacket,Wholesale,6,4913,15,25056.3,8561.81,Credit Card,11,Nov,Q4,2023,11,34.17
+ORD-0198,2023-02-24,North,Delhi,Furniture,Table,Wholesale,17,40044,5,646710.6,136743.49,Credit Card,2,Feb,Q1,2023,2,21.14
+ORD-0199,2023-12-14,Central,Nagpur,Furniture,Chair,Corporate,16,29261,0,468176.0,144118.35,Cash on Delivery,12,Dec,Q4,2023,12,30.78
+ORD-0200,2023-06-28,East,Bhubaneswar,Food,Tea,Wholesale,17,149,15,2153.05,386.96,Online,6,Jun,Q2,2023,6,17.97
+ORD-0201,2023-12-30,North,Delhi,Furniture,Chair,Wholesale,6,13432,10,72532.8,17405.13,Cash on Delivery,12,Dec,Q4,2023,12,24.0
+ORD-0202,2023-07-27,South,Bangalore,Food,Chips,Retail,1,489,0,489.0,135.05,UPI,7,Jul,Q3,2023,7,27.62
+ORD-0203,2023-12-27,North,Delhi,Sports,Football,Corporate,12,4798,15,48939.6,11350.5,UPI,12,Dec,Q4,2023,12,23.19
+ORD-0204,2023-11-02,West,Surat,Sports,Cricket Bat,Corporate,12,13832,10,149385.6,49248.05,Online,11,Nov,Q4,2023,11,32.97
+ORD-0205,2023-12-11,South,Hyderabad,Electronics,Mobile Phone,Corporate,10,20328,20,162624.0,32055.76,Cash on Delivery,12,Dec,Q4,2023,12,19.71
+ORD-0206,2023-10-22,West,Surat,Clothing,Shoes,Wholesale,18,4845,5,82849.5,12160.21,Debit Card,10,Oct,Q4,2023,10,14.68
+ORD-0207,2023-01-28,East,Kolkata,Food,Tea,Wholesale,7,718,15,4272.1,1158.48,Credit Card,1,Jan,Q1,2023,1,27.12
+ORD-0208,2023-09-08,South,Chennai,Sports,Cricket Bat,Wholesale,8,9308,10,67017.6,9520.0,Debit Card,9,Sep,Q3,2023,9,14.21
+ORD-0209,2023-09-11,Central,Bhopal,Sports,Cricket Bat,Wholesale,9,12899,0,116091.0,33666.51,Debit Card,9,Sep,Q3,2023,9,29.0
+ORD-0210,2023-04-22,West,Mumbai,Clothing,Jacket,Retail,2,2452,0,4904.0,1028.7,Cash on Delivery,4,Apr,Q2,2023,4,20.98
+ORD-0211,2023-04-18,Central,Indore,Sports,Gym Dumbbells,Wholesale,6,1472,20,7065.6,1326.24,Debit Card,4,Apr,Q2,2023,4,18.77
+ORD-0212,2023-10-03,South,Hyderabad,Furniture,Sofa,Wholesale,19,46518,5,839649.9,286062.84,Online,10,Oct,Q4,2023,10,34.07
+ORD-0213,2023-05-22,South,Bangalore,Clothing,Jeans,Wholesale,11,3517,10,34818.3,8946.67,Credit Card,5,May,Q2,2023,5,25.7
+ORD-0214,2023-02-08,North,Jaipur,Sports,Badminton Set,Wholesale,12,540,0,6480.0,1832.11,UPI,2,Feb,Q1,2023,2,28.27
+ORD-0215,2023-02-02,Central,Raipur,Clothing,Shoes,Retail,7,2499,10,15743.7,3728.54,Debit Card,2,Feb,Q1,2023,2,23.68
+ORD-0216,2023-09-06,East,Kolkata,Electronics,Laptop,Wholesale,15,7134,0,107010.0,37235.15,Cash on Delivery,9,Sep,Q3,2023,9,34.8
+ORD-0217,2023-12-19,South,Hyderabad,Clothing,Jacket,Corporate,3,2351,5,6700.35,756.78,UPI,12,Dec,Q4,2023,12,11.29
+ORD-0218,2023-12-25,South,Kochi,Electronics,Laptop,Wholesale,1,32973,5,31324.35,7200.25,Online,12,Dec,Q4,2023,12,22.99
+ORD-0219,2023-01-05,East,Kolkata,Food,Tea,Wholesale,16,141,0,2256.0,283.81,UPI,1,Jan,Q1,2023,1,12.58
+ORD-0220,2023-03-12,West,Pune,Clothing,T-Shirt,Retail,17,369,15,5332.05,1001.34,Cash on Delivery,3,Mar,Q1,2023,3,18.78
+ORD-0221,2023-07-30,Central,Raipur,Clothing,T-Shirt,Wholesale,4,1308,10,4708.8,1604.82,Cash on Delivery,7,Jul,Q3,2023,7,34.08
+ORD-0222,2023-05-07,East,Kolkata,Clothing,Saree,Corporate,20,519,5,9861.0,2262.48,Cash on Delivery,5,May,Q2,2023,5,22.94
+ORD-0223,2023-07-20,East,Kolkata,Clothing,Shoes,Retail,13,2274,0,29562.0,6860.5,UPI,7,Jul,Q3,2023,7,23.21
+ORD-0224,2023-06-12,South,Kochi,Sports,Gym Dumbbells,Retail,12,1695,0,20340.0,5020.74,UPI,6,Jun,Q2,2023,6,24.68
+ORD-0225,2023-04-21,North,Delhi,Food,Juice,Corporate,10,768,0,7680.0,1997.83,Debit Card,4,Apr,Q2,2023,4,26.01
+ORD-0226,2023-03-20,East,Kolkata,Furniture,Chair,Corporate,17,37152,20,505267.2,130648.74,Online,3,Mar,Q1,2023,3,25.86
+ORD-0227,2023-06-08,West,Pune,Electronics,Mobile Phone,Corporate,3,61948,0,185844.0,32954.33,Cash on Delivery,6,Jun,Q2,2023,6,17.73
+ORD-0228,2023-03-03,North,Chandigarh,Electronics,Mobile Phone,Retail,16,50443,10,726379.2,102957.52,UPI,3,Mar,Q1,2023,3,14.17
+ORD-0229,2023-03-02,North,Lucknow,Food,Coffee,Corporate,17,640,0,10880.0,2437.52,UPI,3,Mar,Q1,2023,3,22.4
+ORD-0230,2023-01-29,West,Pune,Furniture,Table,Retail,9,16968,0,152712.0,16952.48,Cash on Delivery,1,Jan,Q1,2023,1,11.1
+ORD-0231,2023-01-24,West,Ahmedabad,Food,Tea,Retail,6,808,15,4120.8,643.38,Credit Card,1,Jan,Q1,2023,1,15.61
+ORD-0232,2023-06-13,East,Kolkata,Sports,Badminton Set,Wholesale,4,13678,20,43769.6,15115.98,Online,6,Jun,Q2,2023,6,34.54
+ORD-0233,2023-08-27,East,Bhubaneswar,Furniture,Chair,Corporate,18,26177,20,376948.8,111624.64,Debit Card,8,Aug,Q3,2023,8,29.61
+ORD-0234,2023-05-05,West,Ahmedabad,Sports,Gym Dumbbells,Wholesale,7,7218,0,50526.0,7995.71,Online,5,May,Q2,2023,5,15.82
+ORD-0235,2023-06-21,North,Jaipur,Furniture,Chair,Retail,7,29513,5,196261.45,54543.63,Online,6,Jun,Q2,2023,6,27.79
+ORD-0236,2023-04-29,Central,Raipur,Furniture,Bed,Corporate,3,10749,15,27409.95,3253.77,Online,4,Apr,Q2,2023,4,11.87
+ORD-0237,2023-08-11,South,Bangalore,Furniture,Sofa,Retail,11,22844,5,238719.8,28329.32,Cash on Delivery,8,Aug,Q3,2023,8,11.87
+ORD-0238,2023-10-27,North,Chandigarh,Electronics,Mobile Phone,Retail,15,66086,10,892161.0,304368.47,Credit Card,10,Oct,Q4,2023,10,34.12
+ORD-0239,2023-06-07,West,Ahmedabad,Electronics,Laptop,Corporate,6,44874,10,242319.6,33217.4,Cash on Delivery,6,Jun,Q2,2023,6,13.71
+ORD-0240,2023-07-02,West,Mumbai,Furniture,Sofa,Wholesale,6,31635,20,151848.0,24669.71,Online,7,Jul,Q3,2023,7,16.25
+ORD-0241,2023-03-13,North,Delhi,Electronics,Mobile Phone,Wholesale,5,30969,0,154845.0,38026.98,Online,3,Mar,Q1,2023,3,24.56
+ORD-0242,2023-01-12,North,Chandigarh,Food,Tea,Wholesale,3,522,5,1487.7,492.48,Credit Card,1,Jan,Q1,2023,1,33.1
+ORD-0243,2023-09-12,North,Jaipur,Food,Tea,Corporate,12,336,5,3830.4,416.22,Debit Card,9,Sep,Q3,2023,9,10.87
+ORD-0244,2023-05-06,East,Guwahati,Food,Juice,Corporate,16,442,15,6011.2,900.87,Cash on Delivery,5,May,Q2,2023,5,14.99
+ORD-0245,2023-11-19,Central,Bhopal,Food,Coffee,Wholesale,16,984,20,12595.2,2272.19,Cash on Delivery,11,Nov,Q4,2023,11,18.04
+ORD-0246,2023-01-14,East,Patna,Electronics,Tablet,Retail,2,66824,5,126965.6,43612.04,Cash on Delivery,1,Jan,Q1,2023,1,34.35
+ORD-0247,2023-12-03,South,Hyderabad,Sports,Cricket Bat,Corporate,8,4375,20,28000.0,5026.03,UPI,12,Dec,Q4,2023,12,17.95
+ORD-0248,2023-10-30,North,Lucknow,Sports,Yoga Mat,Retail,5,5563,5,26424.25,5882.28,Online,10,Oct,Q4,2023,10,22.26
+ORD-0249,2023-04-30,Central,Nagpur,Electronics,Smart Watch,Retail,16,5089,5,77352.8,14324.95,UPI,4,Apr,Q2,2023,4,18.52
+ORD-0250,2023-01-31,North,Chandigarh,Sports,Football,Wholesale,4,12043,15,40946.2,10093.41,UPI,1,Jan,Q1,2023,1,24.65
+ORD-0251,2023-06-15,South,Bangalore,Food,Chips,Corporate,11,960,10,9504.0,1480.81,Cash on Delivery,6,Jun,Q2,2023,6,15.58
+ORD-0252,2023-07-13,East,Bhubaneswar,Clothing,Jeans,Corporate,1,4948,10,4453.2,1470.71,Cash on Delivery,7,Jul,Q3,2023,7,33.03
+ORD-0253,2023-11-24,Central,Bhopal,Food,Tea,Corporate,11,377,0,4147.0,1266.56,UPI,11,Nov,Q4,2023,11,30.54
+ORD-0254,2023-08-17,North,Lucknow,Clothing,Jeans,Corporate,3,2402,0,7206.0,1415.87,Credit Card,8,Aug,Q3,2023,8,19.65
+ORD-0255,2023-03-27,West,Surat,Food,Coffee,Corporate,18,857,20,12340.8,3242.45,Cash on Delivery,3,Mar,Q1,2023,3,26.27
+ORD-0256,2023-03-25,West,Mumbai,Electronics,Tablet,Retail,1,46774,5,44435.3,14307.4,Online,3,Mar,Q1,2023,3,32.2
+ORD-0257,2023-10-08,North,Lucknow,Sports,Yoga Mat,Retail,16,10450,15,142120.0,19793.9,UPI,10,Oct,Q4,2023,10,13.93
+ORD-0258,2023-04-16,South,Kochi,Sports,Yoga Mat,Wholesale,9,1313,15,10044.45,2440.22,Cash on Delivery,4,Apr,Q2,2023,4,24.29
+ORD-0259,2023-01-28,East,Kolkata,Food,Biscuits,Retail,10,76,5,722.0,187.39,Credit Card,1,Jan,Q1,2023,1,25.95
+ORD-0260,2023-03-01,East,Guwahati,Food,Chips,Wholesale,9,239,15,1828.35,351.68,Online,3,Mar,Q1,2023,3,19.23
+ORD-0261,2023-05-15,West,Surat,Furniture,Table,Wholesale,9,11904,0,107136.0,13009.18,Debit Card,5,May,Q2,2023,5,12.14
+ORD-0262,2023-07-31,Central,Nagpur,Sports,Cricket Bat,Retail,13,14703,15,162468.15,39508.77,Credit Card,7,Jul,Q3,2023,7,24.32
+ORD-0263,2023-06-03,North,Jaipur,Electronics,Smart Watch,Wholesale,19,72740,0,1382060.0,466187.78,Cash on Delivery,6,Jun,Q2,2023,6,33.73
+ORD-0264,2023-03-27,South,Bangalore,Clothing,T-Shirt,Wholesale,14,3866,5,51417.8,15863.78,UPI,3,Mar,Q1,2023,3,30.85
+ORD-0265,2023-02-04,North,Jaipur,Sports,Gym Dumbbells,Corporate,18,14810,0,266580.0,79077.67,Debit Card,2,Feb,Q1,2023,2,29.66
+ORD-0266,2023-09-25,West,Mumbai,Food,Tea,Corporate,5,626,0,3130.0,927.85,UPI,9,Sep,Q3,2023,9,29.64
+ORD-0267,2023-07-30,East,Guwahati,Food,Juice,Corporate,20,332,5,6308.0,1605.77,Credit Card,7,Jul,Q3,2023,7,25.46
+ORD-0268,2023-01-20,West,Ahmedabad,Clothing,T-Shirt,Wholesale,16,3351,10,48254.4,8576.61,Online,1,Jan,Q1,2023,1,17.77
+ORD-0269,2023-04-27,South,Hyderabad,Food,Coffee,Corporate,9,502,15,3840.3,1095.39,UPI,4,Apr,Q2,2023,4,28.52
+ORD-0270,2023-01-29,Central,Nagpur,Electronics,Tablet,Retail,17,57872,0,983824.0,141114.15,Online,1,Jan,Q1,2023,1,14.34
+ORD-0271,2023-05-08,North,Jaipur,Electronics,Tablet,Retail,7,40910,0,286370.0,77403.98,UPI,5,May,Q2,2023,5,27.03
+ORD-0272,2023-09-08,Central,Raipur,Clothing,Shoes,Corporate,19,3165,10,54121.5,15545.88,Online,9,Sep,Q3,2023,9,28.72
+ORD-0273,2023-05-26,North,Jaipur,Electronics,Mobile Phone,Wholesale,19,33091,5,597292.55,99909.66,Debit Card,5,May,Q2,2023,5,16.73
+ORD-0274,2023-01-11,North,Jaipur,Clothing,Jeans,Corporate,20,2133,10,38394.0,10680.64,UPI,1,Jan,Q1,2023,1,27.82
+ORD-0275,2023-08-05,West,Ahmedabad,Food,Coffee,Retail,7,583,20,3264.8,650.64,Online,8,Aug,Q3,2023,8,19.93
+ORD-0276,2023-09-19,East,Bhubaneswar,Furniture,Chair,Corporate,16,20119,10,289713.6,47885.81,UPI,9,Sep,Q3,2023,9,16.53
+ORD-0277,2023-04-07,South,Bangalore,Electronics,Smart Watch,Wholesale,13,46888,15,518112.4,181011.52,Credit Card,4,Apr,Q2,2023,4,34.94
+ORD-0278,2023-07-27,West,Mumbai,Sports,Yoga Mat,Corporate,7,10958,15,65200.1,21296.41,UPI,7,Jul,Q3,2023,7,32.66
+ORD-0279,2023-09-17,East,Patna,Sports,Football,Retail,10,4737,20,37896.0,11017.49,UPI,9,Sep,Q3,2023,9,29.07
+ORD-0280,2023-12-02,North,Chandigarh,Furniture,Table,Retail,10,26358,10,237222.0,51225.76,Credit Card,12,Dec,Q4,2023,12,21.59
+ORD-0281,2023-01-28,Central,Bhopal,Food,Tea,Retail,17,355,0,6035.0,1917.39,Cash on Delivery,1,Jan,Q1,2023,1,31.77
+ORD-0282,2023-04-13,East,Guwahati,Sports,Gym Dumbbells,Retail,5,5949,5,28257.75,5039.87,Online,4,Apr,Q2,2023,4,17.84
+ORD-0283,2023-08-20,East,Patna,Clothing,Saree,Wholesale,6,1021,15,5207.1,1045.84,Credit Card,8,Aug,Q3,2023,8,20.08
+ORD-0284,2023-01-03,North,Chandigarh,Furniture,Chair,Wholesale,11,3174,5,33168.3,5193.04,UPI,1,Jan,Q1,2023,1,15.66
+ORD-0285,2023-03-08,North,Jaipur,Sports,Yoga Mat,Corporate,10,5264,15,44744.0,12615.93,Debit Card,3,Mar,Q1,2023,3,28.2
+ORD-0286,2023-06-22,West,Pune,Furniture,Bed,Retail,12,28436,5,324170.4,91348.69,Cash on Delivery,6,Jun,Q2,2023,6,28.18
+ORD-0287,2023-01-12,Central,Nagpur,Electronics,Tablet,Corporate,2,54177,20,86683.2,30223.84,Online,1,Jan,Q1,2023,1,34.87
+ORD-0288,2023-12-01,North,Delhi,Electronics,Headphones,Corporate,15,54840,5,781470.0,118294.03,Online,12,Dec,Q4,2023,12,15.14
+ORD-0289,2023-06-04,West,Mumbai,Sports,Badminton Set,Retail,20,12276,20,196416.0,25422.84,Online,6,Jun,Q2,2023,6,12.94
+ORD-0290,2023-09-12,South,Bangalore,Furniture,Bookshelf,Retail,7,21356,20,119593.6,26799.57,Credit Card,9,Sep,Q3,2023,9,22.41
+ORD-0291,2023-06-19,South,Chennai,Electronics,Laptop,Retail,4,69763,0,279052.0,78383.17,UPI,6,Jun,Q2,2023,6,28.09
+ORD-0292,2023-11-26,South,Kochi,Furniture,Sofa,Corporate,15,13449,10,181561.5,34506.43,UPI,11,Nov,Q4,2023,11,19.01
+ORD-0293,2023-08-07,North,Delhi,Electronics,Laptop,Corporate,5,27349,20,109396.0,18277.59,Online,8,Aug,Q3,2023,8,16.71
+ORD-0294,2023-07-10,East,Patna,Electronics,Headphones,Corporate,13,64839,15,716470.95,214923.21,Cash on Delivery,7,Jul,Q3,2023,7,30.0
+ORD-0295,2023-02-27,South,Chennai,Clothing,T-Shirt,Wholesale,14,4960,20,55552.0,10829.18,Debit Card,2,Feb,Q1,2023,2,19.49
+ORD-0296,2023-01-15,South,Kochi,Food,Biscuits,Corporate,14,317,10,3994.2,411.76,Debit Card,1,Jan,Q1,2023,1,10.31
+ORD-0297,2023-10-23,Central,Nagpur,Furniture,Bookshelf,Corporate,17,45366,15,655538.7,122216.91,Credit Card,10,Oct,Q4,2023,10,18.64
+ORD-0298,2023-03-18,Central,Bhopal,Electronics,Mobile Phone,Wholesale,17,66510,15,961069.5,173144.8,UPI,3,Mar,Q1,2023,3,18.02
+ORD-0299,2023-01-26,Central,Nagpur,Sports,Gym Dumbbells,Wholesale,13,13627,20,141720.8,30048.3,Credit Card,1,Jan,Q1,2023,1,21.2
+ORD-0300,2023-06-11,North,Jaipur,Electronics,Laptop,Corporate,13,59046,0,767598.0,228702.62,UPI,6,Jun,Q2,2023,6,29.79
+ORD-0301,2023-09-18,Central,Nagpur,Food,Coffee,Corporate,12,389,20,3734.4,933.55,UPI,9,Sep,Q3,2023,9,25.0
+ORD-0302,2023-08-20,North,Delhi,Clothing,T-Shirt,Retail,11,2691,0,29601.0,3298.87,Credit Card,8,Aug,Q3,2023,8,11.14
+ORD-0303,2023-03-13,West,Mumbai,Furniture,Bookshelf,Retail,7,27748,5,184524.2,51518.6,Credit Card,3,Mar,Q1,2023,3,27.92
+ORD-0304,2023-01-24,Central,Bhopal,Food,Chips,Wholesale,19,54,0,1026.0,244.5,Debit Card,1,Jan,Q1,2023,1,23.83
+ORD-0305,2023-09-05,Central,Nagpur,Sports,Football,Wholesale,5,10431,10,46939.5,10609.62,Credit Card,9,Sep,Q3,2023,9,22.6
+ORD-0306,2023-11-08,South,Hyderabad,Food,Coffee,Corporate,10,472,20,3776.0,659.77,Debit Card,11,Nov,Q4,2023,11,17.47
+ORD-0307,2023-06-10,Central,Nagpur,Clothing,Jeans,Corporate,20,3128,5,59432.0,13430.05,UPI,6,Jun,Q2,2023,6,22.6
+ORD-0308,2023-12-30,North,Lucknow,Sports,Gym Dumbbells,Wholesale,19,14285,20,217132.0,37234.23,Online,12,Dec,Q4,2023,12,17.15
+ORD-0309,2023-09-25,North,Delhi,Food,Tea,Corporate,2,818,5,1554.2,537.57,UPI,9,Sep,Q3,2023,9,34.59
+ORD-0310,2023-03-16,North,Lucknow,Clothing,Saree,Corporate,2,4007,20,6411.2,2027.29,Debit Card,3,Mar,Q1,2023,3,31.62
+ORD-0311,2023-07-19,South,Hyderabad,Electronics,Headphones,Wholesale,13,59600,10,697320.0,105136.2,Cash on Delivery,7,Jul,Q3,2023,7,15.08
+ORD-0312,2023-11-21,East,Patna,Clothing,Jacket,Retail,15,910,20,10920.0,1417.84,Credit Card,11,Nov,Q4,2023,11,12.98
+ORD-0313,2023-05-23,Central,Indore,Clothing,Jeans,Wholesale,19,346,5,6245.3,686.89,Debit Card,5,May,Q2,2023,5,11.0
+ORD-0314,2023-01-27,Central,Indore,Food,Juice,Corporate,18,375,5,6412.5,2175.42,Online,1,Jan,Q1,2023,1,33.92
+ORD-0315,2023-09-16,South,Kochi,Sports,Yoga Mat,Wholesale,13,3995,10,46741.5,8542.79,Cash on Delivery,9,Sep,Q3,2023,9,18.28
+ORD-0316,2023-11-13,Central,Raipur,Sports,Cricket Bat,Retail,4,11022,20,35270.4,11626.95,Online,11,Nov,Q4,2023,11,32.97
+ORD-0317,2023-12-16,East,Guwahati,Electronics,Headphones,Corporate,9,75809,10,614052.9,140358.53,Credit Card,12,Dec,Q4,2023,12,22.86
+ORD-0318,2023-09-07,North,Lucknow,Clothing,Jacket,Retail,17,1086,20,14769.6,1504.03,Cash on Delivery,9,Sep,Q3,2023,9,10.18
+ORD-0319,2023-12-10,South,Kochi,Electronics,Mobile Phone,Retail,18,62047,15,949319.1,265066.1,Online,12,Dec,Q4,2023,12,27.92
+ORD-0320,2023-02-07,North,Chandigarh,Furniture,Bookshelf,Retail,3,28714,15,73220.7,15248.67,Credit Card,2,Feb,Q1,2023,2,20.83
+ORD-0321,2023-12-11,North,Delhi,Sports,Cricket Bat,Corporate,19,8738,0,166022.0,28632.01,UPI,12,Dec,Q4,2023,12,17.25
+ORD-0322,2023-11-07,North,Lucknow,Food,Chips,Corporate,13,596,5,7360.6,2110.2,UPI,11,Nov,Q4,2023,11,28.67
+ORD-0323,2023-11-21,South,Hyderabad,Furniture,Chair,Corporate,18,10076,20,145094.4,36152.26,Debit Card,11,Nov,Q4,2023,11,24.92
+ORD-0324,2023-02-13,East,Patna,Furniture,Table,Retail,14,12548,20,140537.6,43382.14,Online,2,Feb,Q1,2023,2,30.87
+ORD-0325,2023-04-03,Central,Bhopal,Sports,Gym Dumbbells,Corporate,18,4607,0,82926.0,12385.36,Credit Card,4,Apr,Q2,2023,4,14.94
+ORD-0326,2023-06-19,East,Patna,Clothing,T-Shirt,Wholesale,10,1885,10,16965.0,4310.56,Debit Card,6,Jun,Q2,2023,6,25.41
+ORD-0327,2023-03-20,Central,Indore,Furniture,Bed,Wholesale,6,18133,15,92478.3,15644.55,Cash on Delivery,3,Mar,Q1,2023,3,16.92
+ORD-0328,2023-12-14,East,Guwahati,Food,Chips,Wholesale,12,161,20,1545.6,186.23,Cash on Delivery,12,Dec,Q4,2023,12,12.05
+ORD-0329,2023-10-03,South,Hyderabad,Electronics,Laptop,Retail,1,71476,20,57180.8,8759.54,Debit Card,10,Oct,Q4,2023,10,15.32
+ORD-0330,2023-05-14,Central,Raipur,Clothing,Jacket,Wholesale,13,2683,20,27903.2,3422.01,Debit Card,5,May,Q2,2023,5,12.26
+ORD-0331,2023-01-06,South,Bangalore,Sports,Football,Wholesale,15,11303,5,161067.75,45740.01,UPI,1,Jan,Q1,2023,1,28.4
+ORD-0332,2023-01-21,South,Kochi,Clothing,T-Shirt,Wholesale,9,2217,20,15962.4,5218.61,Credit Card,1,Jan,Q1,2023,1,32.69
+ORD-0333,2023-08-29,West,Mumbai,Electronics,Tablet,Corporate,4,73337,20,234678.4,33667.54,Credit Card,8,Aug,Q3,2023,8,14.35
+ORD-0334,2023-07-07,Central,Bhopal,Sports,Badminton Set,Wholesale,13,13889,10,162501.3,36029.04,Debit Card,7,Jul,Q3,2023,7,22.17
+ORD-0335,2023-01-04,Central,Nagpur,Food,Tea,Wholesale,8,337,5,2561.2,375.8,Debit Card,1,Jan,Q1,2023,1,14.67
+ORD-0336,2023-03-02,South,Kochi,Furniture,Chair,Retail,16,15808,15,214988.8,22705.29,Cash on Delivery,3,Mar,Q1,2023,3,10.56
+ORD-0337,2023-10-21,Central,Nagpur,Clothing,Saree,Corporate,2,758,20,1212.8,411.82,Debit Card,10,Oct,Q4,2023,10,33.96
+ORD-0338,2023-11-23,North,Lucknow,Electronics,Mobile Phone,Corporate,15,66789,15,851559.75,213068.49,Cash on Delivery,11,Nov,Q4,2023,11,25.02
+ORD-0339,2023-11-16,Central,Indore,Clothing,Jacket,Corporate,15,2182,0,32730.0,3408.52,Debit Card,11,Nov,Q4,2023,11,10.41
+ORD-0340,2023-12-17,West,Pune,Sports,Cricket Bat,Corporate,6,12827,0,76962.0,9489.22,Cash on Delivery,12,Dec,Q4,2023,12,12.33
+ORD-0341,2023-11-05,Central,Bhopal,Food,Juice,Wholesale,14,592,5,7873.6,2634.55,Credit Card,11,Nov,Q4,2023,11,33.46
+ORD-0342,2023-06-29,Central,Bhopal,Food,Tea,Retail,9,340,20,2448.0,494.89,Online,6,Jun,Q2,2023,6,20.22
+ORD-0343,2023-12-30,North,Delhi,Sports,Cricket Bat,Corporate,13,2246,5,27738.1,5728.41,UPI,12,Dec,Q4,2023,12,20.65
+ORD-0344,2023-05-14,Central,Raipur,Sports,Badminton Set,Wholesale,20,9545,20,152720.0,33692.62,Debit Card,5,May,Q2,2023,5,22.06
+ORD-0345,2023-10-12,West,Ahmedabad,Furniture,Bookshelf,Corporate,12,45206,5,515348.4,109072.83,Cash on Delivery,10,Oct,Q4,2023,10,21.16
+ORD-0346,2023-02-21,South,Kochi,Furniture,Bookshelf,Wholesale,20,27500,0,550000.0,168197.63,Debit Card,2,Feb,Q1,2023,2,30.58
+ORD-0347,2023-08-11,North,Delhi,Furniture,Table,Wholesale,12,49480,20,475008.0,125422.92,Debit Card,8,Aug,Q3,2023,8,26.4
+ORD-0348,2023-01-30,South,Kochi,Food,Biscuits,Corporate,7,84,20,470.4,107.08,Cash on Delivery,1,Jan,Q1,2023,1,22.76
+ORD-0349,2023-11-11,South,Chennai,Furniture,Table,Wholesale,1,20083,10,18074.7,4833.46,Debit Card,11,Nov,Q4,2023,11,26.74
+ORD-0350,2023-04-13,Central,Bhopal,Electronics,Laptop,Retail,18,42289,10,685081.8,107265.91,Credit Card,4,Apr,Q2,2023,4,15.66
+ORD-0351,2023-07-26,Central,Bhopal,Furniture,Table,Retail,14,38610,10,486486.0,89995.76,Debit Card,7,Jul,Q3,2023,7,18.5
+ORD-0352,2023-05-12,Central,Indore,Food,Chips,Retail,19,844,15,13630.6,4418.1,Credit Card,5,May,Q2,2023,5,32.41
+ORD-0353,2023-03-01,East,Kolkata,Food,Tea,Wholesale,8,578,0,4624.0,1272.55,Cash on Delivery,3,Mar,Q1,2023,3,27.52
+ORD-0354,2023-05-28,North,Jaipur,Furniture,Chair,Corporate,18,22569,20,324993.6,54361.34,Cash on Delivery,5,May,Q2,2023,5,16.73
+ORD-0355,2023-09-13,South,Bangalore,Clothing,Jacket,Retail,7,1961,10,12354.3,1717.23,Online,9,Sep,Q3,2023,9,13.9
+ORD-0356,2023-02-10,West,Mumbai,Sports,Cricket Bat,Wholesale,16,14934,20,191155.2,60632.94,Cash on Delivery,2,Feb,Q1,2023,2,31.72
+ORD-0357,2023-09-19,East,Guwahati,Clothing,Saree,Wholesale,5,4606,0,23030.0,5196.0,Cash on Delivery,9,Sep,Q3,2023,9,22.56
+ORD-0358,2023-08-23,North,Jaipur,Furniture,Chair,Wholesale,1,40076,10,36068.4,9132.32,Cash on Delivery,8,Aug,Q3,2023,8,25.32
+ORD-0359,2023-10-08,East,Patna,Furniture,Bed,Wholesale,20,14052,5,266988.0,54672.0,UPI,10,Oct,Q4,2023,10,20.48
+ORD-0360,2023-07-25,East,Guwahati,Clothing,Saree,Wholesale,5,1118,5,5310.5,1268.33,Cash on Delivery,7,Jul,Q3,2023,7,23.88
+ORD-0361,2023-03-16,South,Kochi,Electronics,Mobile Phone,Wholesale,14,70483,10,888085.8,263169.34,UPI,3,Mar,Q1,2023,3,29.63
+ORD-0362,2023-10-15,Central,Bhopal,Food,Biscuits,Wholesale,6,537,0,3222.0,684.56,UPI,10,Oct,Q4,2023,10,21.25
+ORD-0363,2023-07-04,East,Bhubaneswar,Furniture,Chair,Corporate,14,46537,20,521214.4,127162.56,Debit Card,7,Jul,Q3,2023,7,24.4
+ORD-0364,2023-03-31,East,Bhubaneswar,Furniture,Bookshelf,Retail,16,26973,15,366832.8,94616.47,Cash on Delivery,3,Mar,Q1,2023,3,25.79
+ORD-0365,2023-11-24,East,Guwahati,Sports,Yoga Mat,Wholesale,13,4239,10,49596.3,8888.63,UPI,11,Nov,Q4,2023,11,17.92
+ORD-0366,2023-11-06,West,Ahmedabad,Food,Coffee,Retail,19,221,0,4199.0,551.16,UPI,11,Nov,Q4,2023,11,13.13
+ORD-0367,2023-12-25,North,Chandigarh,Clothing,Shoes,Corporate,4,822,0,3288.0,962.51,Online,12,Dec,Q4,2023,12,29.27
+ORD-0368,2023-02-23,East,Patna,Electronics,Headphones,Retail,10,35062,5,333089.0,44240.64,Online,2,Feb,Q1,2023,2,13.28
+ORD-0369,2023-01-18,East,Bhubaneswar,Food,Chips,Corporate,18,188,20,2707.2,390.54,Credit Card,1,Jan,Q1,2023,1,14.43
+ORD-0370,2023-11-20,Central,Raipur,Sports,Yoga Mat,Wholesale,10,13684,0,136840.0,28800.04,Credit Card,11,Nov,Q4,2023,11,21.05
+ORD-0371,2023-05-14,South,Hyderabad,Electronics,Laptop,Wholesale,17,22865,0,388705.0,105705.41,Credit Card,5,May,Q2,2023,5,27.19
+ORD-0372,2023-06-03,North,Jaipur,Furniture,Bookshelf,Retail,8,26487,20,169516.8,35475.9,Cash on Delivery,6,Jun,Q2,2023,6,20.93
+ORD-0373,2023-11-27,West,Surat,Clothing,Jacket,Corporate,3,2262,20,5428.8,1638.92,UPI,11,Nov,Q4,2023,11,30.19
+ORD-0374,2023-05-26,Central,Indore,Food,Tea,Wholesale,3,163,15,415.65,105.75,Debit Card,5,May,Q2,2023,5,25.44
+ORD-0375,2023-09-09,South,Hyderabad,Electronics,Mobile Phone,Wholesale,2,75119,10,135214.2,17748.19,Online,9,Sep,Q3,2023,9,13.13
+ORD-0376,2023-04-30,North,Chandigarh,Electronics,Headphones,Wholesale,7,49815,15,296399.25,103588.83,Online,4,Apr,Q2,2023,4,34.95
+ORD-0377,2023-06-19,North,Chandigarh,Electronics,Tablet,Retail,13,14356,10,167965.2,51113.94,Online,6,Jun,Q2,2023,6,30.43
+ORD-0378,2023-05-08,West,Surat,Clothing,T-Shirt,Wholesale,7,1069,15,6360.55,1254.81,UPI,5,May,Q2,2023,5,19.73
+ORD-0379,2023-03-23,North,Delhi,Furniture,Bed,Retail,10,5413,5,51423.5,17654.64,Credit Card,3,Mar,Q1,2023,3,34.33
+ORD-0380,2023-06-16,North,Chandigarh,Furniture,Bookshelf,Retail,4,2585,15,8789.0,2391.5,UPI,6,Jun,Q2,2023,6,27.21
+ORD-0381,2023-02-15,South,Bangalore,Food,Biscuits,Retail,20,414,5,7866.0,2165.76,Cash on Delivery,2,Feb,Q1,2023,2,27.53
+ORD-0382,2023-09-07,South,Hyderabad,Sports,Badminton Set,Retail,15,6368,5,90744.0,14761.69,Credit Card,9,Sep,Q3,2023,9,16.27
+ORD-0383,2023-12-28,West,Ahmedabad,Sports,Gym Dumbbells,Corporate,7,5803,15,34527.85,5829.38,Debit Card,12,Dec,Q4,2023,12,16.88
+ORD-0384,2023-03-24,North,Chandigarh,Food,Coffee,Retail,9,50,20,360.0,70.11,Online,3,Mar,Q1,2023,3,19.48
+ORD-0385,2023-11-14,East,Patna,Furniture,Chair,Wholesale,18,36345,20,523368.0,72503.68,UPI,11,Nov,Q4,2023,11,13.85
+ORD-0386,2023-07-29,East,Kolkata,Electronics,Smart Watch,Retail,3,10737,5,30600.45,3879.03,Online,7,Jul,Q3,2023,7,12.68
+ORD-0387,2023-01-17,Central,Raipur,Food,Juice,Retail,20,276,0,5520.0,570.06,Credit Card,1,Jan,Q1,2023,1,10.33
+ORD-0388,2023-02-10,West,Mumbai,Furniture,Bookshelf,Wholesale,14,42431,0,594034.0,168453.24,Online,2,Feb,Q1,2023,2,28.36
+ORD-0389,2023-04-21,Central,Bhopal,Electronics,Mobile Phone,Retail,18,55506,5,949152.6,230176.07,Debit Card,4,Apr,Q2,2023,4,24.25
+ORD-0390,2023-10-13,West,Mumbai,Sports,Badminton Set,Wholesale,15,3455,20,41460.0,8308.14,Cash on Delivery,10,Oct,Q4,2023,10,20.04
+ORD-0391,2023-10-01,Central,Raipur,Furniture,Sofa,Wholesale,18,29023,15,444051.9,136119.11,Debit Card,10,Oct,Q4,2023,10,30.65
+ORD-0392,2023-05-04,Central,Nagpur,Food,Juice,Corporate,9,456,0,4104.0,1418.91,Online,5,May,Q2,2023,5,34.57
+ORD-0393,2023-09-23,South,Hyderabad,Electronics,Tablet,Corporate,8,33157,10,238730.4,78728.04,Debit Card,9,Sep,Q3,2023,9,32.98
+ORD-0394,2023-10-20,Central,Nagpur,Electronics,Laptop,Wholesale,15,51616,20,619392.0,100629.04,UPI,10,Oct,Q4,2023,10,16.25
+ORD-0395,2023-02-17,Central,Raipur,Sports,Football,Retail,3,14028,20,33667.2,10264.42,Debit Card,2,Feb,Q1,2023,2,30.49
+ORD-0396,2023-11-25,East,Kolkata,Sports,Gym Dumbbells,Retail,3,13888,15,35414.4,7229.16,Cash on Delivery,11,Nov,Q4,2023,11,20.41
+ORD-0397,2023-12-01,Central,Bhopal,Food,Biscuits,Corporate,10,602,5,5719.0,1039.19,Cash on Delivery,12,Dec,Q4,2023,12,18.17
+ORD-0398,2023-03-20,North,Jaipur,Food,Juice,Wholesale,19,492,15,7945.8,1088.6,Online,3,Mar,Q1,2023,3,13.7
+ORD-0399,2023-09-01,Central,Bhopal,Sports,Gym Dumbbells,Wholesale,9,13178,5,112671.9,32732.11,Debit Card,9,Sep,Q3,2023,9,29.05
+ORD-0400,2023-04-12,West,Surat,Sports,Football,Corporate,18,4862,15,74388.6,13453.39,Online,4,Apr,Q2,2023,4,18.09
+ORD-0401,2023-02-27,West,Surat,Furniture,Sofa,Wholesale,7,40920,10,257796.0,36687.93,Debit Card,2,Feb,Q1,2023,2,14.23
+ORD-0402,2023-08-15,Central,Nagpur,Food,Biscuits,Retail,8,825,0,6600.0,845.41,Cash on Delivery,8,Aug,Q3,2023,8,12.81
+ORD-0403,2023-11-14,South,Hyderabad,Electronics,Tablet,Retail,4,44992,5,170969.6,48726.89,Cash on Delivery,11,Nov,Q4,2023,11,28.5
+ORD-0404,2023-10-07,Central,Indore,Sports,Gym Dumbbells,Retail,20,11371,20,181936.0,20171.34,Online,10,Oct,Q4,2023,10,11.09
+ORD-0405,2023-05-26,South,Hyderabad,Electronics,Headphones,Retail,1,13729,10,12356.1,3905.4,UPI,5,May,Q2,2023,5,31.61
+ORD-0406,2023-11-29,West,Pune,Food,Juice,Wholesale,4,594,5,2257.2,337.95,Debit Card,11,Nov,Q4,2023,11,14.97
+ORD-0407,2023-12-31,North,Delhi,Clothing,Saree,Wholesale,10,4313,0,43130.0,8052.15,UPI,12,Dec,Q4,2023,12,18.67
+ORD-0408,2023-11-17,East,Patna,Sports,Badminton Set,Wholesale,2,5090,5,9671.0,1333.89,Cash on Delivery,11,Nov,Q4,2023,11,13.79
+ORD-0409,2023-02-14,West,Pune,Food,Tea,Retail,19,981,10,16775.1,3561.22,Cash on Delivery,2,Feb,Q1,2023,2,21.23
+ORD-0410,2023-12-01,South,Bangalore,Clothing,Jacket,Corporate,17,3823,5,61741.45,11074.81,Debit Card,12,Dec,Q4,2023,12,17.94
+ORD-0411,2023-03-02,South,Hyderabad,Clothing,T-Shirt,Retail,11,3668,10,36313.2,5010.83,Online,3,Mar,Q1,2023,3,13.8
+ORD-0412,2023-03-09,South,Chennai,Sports,Yoga Mat,Corporate,9,4283,0,38547.0,7316.81,Credit Card,3,Mar,Q1,2023,3,18.98
+ORD-0413,2023-03-10,Central,Raipur,Furniture,Table,Retail,13,11012,5,135998.2,14695.61,UPI,3,Mar,Q1,2023,3,10.81
+ORD-0414,2023-07-31,South,Bangalore,Clothing,T-Shirt,Wholesale,6,4313,15,21996.3,7080.54,Credit Card,7,Jul,Q3,2023,7,32.19
+ORD-0415,2023-01-22,Central,Raipur,Furniture,Bed,Wholesale,20,36421,0,728420.0,167654.8,Credit Card,1,Jan,Q1,2023,1,23.02
+ORD-0416,2023-01-22,South,Kochi,Electronics,Smart Watch,Wholesale,13,72649,15,802771.45,257769.43,Credit Card,1,Jan,Q1,2023,1,32.11
+ORD-0417,2023-03-27,West,Ahmedabad,Sports,Cricket Bat,Corporate,17,1981,20,26941.6,3456.42,Debit Card,3,Mar,Q1,2023,3,12.83
+ORD-0418,2023-03-11,West,Surat,Furniture,Bed,Retail,1,40686,5,38651.7,12393.17,UPI,3,Mar,Q1,2023,3,32.06
+ORD-0419,2023-06-15,South,Chennai,Electronics,Laptop,Retail,15,52571,20,630852.0,159617.0,Credit Card,6,Jun,Q2,2023,6,25.3
+ORD-0420,2023-10-09,West,Mumbai,Clothing,Jacket,Wholesale,19,1628,0,30932.0,6337.83,Credit Card,10,Oct,Q4,2023,10,20.49
+ORD-0421,2023-05-28,South,Chennai,Clothing,Jeans,Retail,1,400,15,340.0,80.2,Debit Card,5,May,Q2,2023,5,23.59
+ORD-0422,2023-09-10,South,Bangalore,Sports,Gym Dumbbells,Corporate,15,10332,0,154980.0,24979.41,UPI,9,Sep,Q3,2023,9,16.12
+ORD-0423,2023-11-14,Central,Nagpur,Electronics,Mobile Phone,Corporate,5,12217,0,61085.0,16294.37,UPI,11,Nov,Q4,2023,11,26.67
+ORD-0424,2023-06-19,North,Delhi,Electronics,Headphones,Corporate,6,26146,20,125500.8,30505.56,Cash on Delivery,6,Jun,Q2,2023,6,24.31
+ORD-0425,2023-08-22,Central,Indore,Electronics,Laptop,Retail,10,47312,15,402152.0,124999.86,UPI,8,Aug,Q3,2023,8,31.08
+ORD-0426,2023-08-30,South,Chennai,Furniture,Sofa,Corporate,17,15752,20,214227.2,24538.9,Debit Card,8,Aug,Q3,2023,8,11.45
+ORD-0427,2023-02-14,West,Ahmedabad,Food,Juice,Wholesale,11,688,5,7189.6,1823.08,Debit Card,2,Feb,Q1,2023,2,25.36
+ORD-0428,2023-11-20,West,Surat,Clothing,Saree,Retail,8,1885,15,12818.0,3286.09,Cash on Delivery,11,Nov,Q4,2023,11,25.64
+ORD-0429,2023-11-12,West,Surat,Electronics,Tablet,Retail,12,78454,10,847303.2,138622.52,UPI,11,Nov,Q4,2023,11,16.36
+ORD-0430,2023-06-03,Central,Indore,Electronics,Laptop,Retail,11,49742,0,547162.0,168531.75,UPI,6,Jun,Q2,2023,6,30.8
+ORD-0431,2023-06-23,West,Surat,Electronics,Mobile Phone,Wholesale,16,25366,15,344977.6,102112.42,Online,6,Jun,Q2,2023,6,29.6
+ORD-0432,2023-09-24,East,Bhubaneswar,Sports,Yoga Mat,Wholesale,1,2946,10,2651.4,822.42,Credit Card,9,Sep,Q3,2023,9,31.02
+ORD-0433,2023-11-17,Central,Nagpur,Sports,Yoga Mat,Wholesale,13,14554,10,170281.8,47246.39,Credit Card,11,Nov,Q4,2023,11,27.75
+ORD-0434,2023-02-14,West,Pune,Furniture,Bed,Retail,10,21812,10,196308.0,58153.5,Online,2,Feb,Q1,2023,2,29.62
+ORD-0435,2023-08-16,Central,Bhopal,Food,Juice,Wholesale,5,800,20,3200.0,568.29,Cash on Delivery,8,Aug,Q3,2023,8,17.76
+ORD-0436,2023-02-20,Central,Nagpur,Clothing,T-Shirt,Corporate,15,4579,0,68685.0,18666.05,Online,2,Feb,Q1,2023,2,27.18
+ORD-0437,2023-06-20,West,Mumbai,Electronics,Smart Watch,Wholesale,10,7946,10,71514.0,10737.03,UPI,6,Jun,Q2,2023,6,15.01
+ORD-0438,2023-09-30,East,Guwahati,Electronics,Tablet,Retail,5,25643,20,102572.0,23439.26,Debit Card,9,Sep,Q3,2023,9,22.85
+ORD-0439,2023-06-29,Central,Indore,Furniture,Table,Retail,10,6668,10,60012.0,14111.48,Cash on Delivery,6,Jun,Q2,2023,6,23.51
+ORD-0440,2023-01-15,West,Mumbai,Electronics,Headphones,Corporate,2,16287,20,26059.2,8412.4,Credit Card,1,Jan,Q1,2023,1,32.28
+ORD-0441,2023-11-12,East,Bhubaneswar,Furniture,Table,Wholesale,18,39210,15,599913.0,74578.63,Credit Card,11,Nov,Q4,2023,11,12.43
+ORD-0442,2023-08-29,South,Bangalore,Clothing,Saree,Wholesale,9,3511,10,28439.1,8451.95,Credit Card,8,Aug,Q3,2023,8,29.72
+ORD-0443,2023-09-07,North,Delhi,Food,Biscuits,Retail,12,339,10,3661.2,919.36,Debit Card,9,Sep,Q3,2023,9,25.11
+ORD-0444,2023-02-22,West,Mumbai,Furniture,Bookshelf,Retail,3,32210,15,82135.5,13112.43,Debit Card,2,Feb,Q1,2023,2,15.96
+ORD-0445,2023-03-23,West,Surat,Electronics,Tablet,Retail,7,61511,20,344461.6,94221.71,Online,3,Mar,Q1,2023,3,27.35
+ORD-0446,2023-12-31,Central,Raipur,Electronics,Smart Watch,Wholesale,20,65674,15,1116458.0,160818.52,Online,12,Dec,Q4,2023,12,14.4
+ORD-0447,2023-11-03,North,Jaipur,Furniture,Bed,Corporate,2,11104,0,22208.0,6424.1,Cash on Delivery,11,Nov,Q4,2023,11,28.93
+ORD-0448,2023-08-20,Central,Indore,Food,Juice,Corporate,19,747,10,12773.7,2234.55,UPI,8,Aug,Q3,2023,8,17.49
+ORD-0449,2023-08-11,East,Kolkata,Sports,Cricket Bat,Corporate,20,5319,0,106380.0,20457.48,Online,8,Aug,Q3,2023,8,19.23
+ORD-0450,2023-01-01,Central,Indore,Electronics,Tablet,Wholesale,1,35833,10,32249.7,8963.59,Credit Card,1,Jan,Q1,2023,1,27.79
+ORD-0451,2023-08-11,Central,Nagpur,Clothing,Shoes,Corporate,5,4850,15,20612.5,2856.21,Cash on Delivery,8,Aug,Q3,2023,8,13.86
+ORD-0452,2023-03-10,North,Delhi,Electronics,Mobile Phone,Corporate,16,62243,15,846504.8,266681.34,Debit Card,3,Mar,Q1,2023,3,31.5
+ORD-0453,2023-08-06,Central,Nagpur,Food,Juice,Retail,14,413,5,5492.9,1132.6,Debit Card,8,Aug,Q3,2023,8,20.62
+ORD-0454,2023-09-13,South,Hyderabad,Food,Juice,Wholesale,19,631,10,10790.1,1384.27,Online,9,Sep,Q3,2023,9,12.83
+ORD-0455,2023-03-14,Central,Indore,Food,Juice,Corporate,3,533,0,1599.0,433.36,Debit Card,3,Mar,Q1,2023,3,27.1
+ORD-0456,2023-06-09,Central,Bhopal,Furniture,Bookshelf,Wholesale,1,35597,20,28477.6,8072.08,UPI,6,Jun,Q2,2023,6,28.35
+ORD-0457,2023-05-31,East,Patna,Electronics,Smart Watch,Retail,10,78886,20,631088.0,89784.77,UPI,5,May,Q2,2023,5,14.23
+ORD-0458,2023-11-16,North,Lucknow,Food,Biscuits,Wholesale,5,308,20,1232.0,209.74,Online,11,Nov,Q4,2023,11,17.02
+ORD-0459,2023-02-27,Central,Nagpur,Sports,Football,Corporate,15,11981,5,170729.25,37770.37,Online,2,Feb,Q1,2023,2,22.12
+ORD-0460,2023-06-25,North,Chandigarh,Sports,Football,Corporate,16,7711,5,117207.2,17899.2,UPI,6,Jun,Q2,2023,6,15.27
+ORD-0461,2023-01-28,East,Kolkata,Electronics,Mobile Phone,Corporate,15,57264,20,687168.0,108857.94,Credit Card,1,Jan,Q1,2023,1,15.84
+ORD-0462,2023-08-31,East,Patna,Sports,Gym Dumbbells,Retail,1,5672,20,4537.6,1228.41,Online,8,Aug,Q3,2023,8,27.07
+ORD-0463,2023-09-30,East,Guwahati,Sports,Badminton Set,Corporate,11,11220,20,98736.0,19528.84,Cash on Delivery,9,Sep,Q3,2023,9,19.78
+ORD-0464,2023-12-11,Central,Nagpur,Sports,Badminton Set,Retail,6,638,0,3828.0,394.25,Debit Card,12,Dec,Q4,2023,12,10.3
+ORD-0465,2023-02-23,West,Ahmedabad,Clothing,Jacket,Corporate,9,578,0,5202.0,1740.73,Cash on Delivery,2,Feb,Q1,2023,2,33.46
+ORD-0466,2023-11-03,North,Delhi,Electronics,Smart Watch,Wholesale,5,54277,5,257815.75,42110.06,Online,11,Nov,Q4,2023,11,16.33
+ORD-0467,2023-11-24,West,Ahmedabad,Food,Coffee,Retail,9,845,15,6464.25,1274.41,UPI,11,Nov,Q4,2023,11,19.71
+ORD-0468,2023-05-16,South,Kochi,Electronics,Headphones,Wholesale,7,56463,5,375478.95,88296.89,Cash on Delivery,5,May,Q2,2023,5,23.52
+ORD-0469,2023-11-11,North,Jaipur,Furniture,Chair,Wholesale,2,39443,15,67053.1,7019.87,Cash on Delivery,11,Nov,Q4,2023,11,10.47
+ORD-0470,2023-12-01,North,Delhi,Food,Coffee,Wholesale,5,53,15,225.25,49.45,Online,12,Dec,Q4,2023,12,21.95
+ORD-0471,2023-10-04,South,Chennai,Food,Chips,Corporate,4,391,10,1407.6,281.74,Online,10,Oct,Q4,2023,10,20.02
+ORD-0472,2023-07-07,Central,Indore,Electronics,Headphones,Wholesale,10,31623,5,300418.5,52488.4,Online,7,Jul,Q3,2023,7,17.47
+ORD-0473,2023-11-19,East,Guwahati,Electronics,Headphones,Wholesale,7,23342,20,130715.2,20864.93,Online,11,Nov,Q4,2023,11,15.96
+ORD-0474,2023-10-04,East,Guwahati,Sports,Gym Dumbbells,Retail,1,13406,0,13406.0,2699.66,Debit Card,10,Oct,Q4,2023,10,20.14
+ORD-0475,2023-08-23,Central,Nagpur,Sports,Football,Corporate,3,812,15,2070.6,676.66,Online,8,Aug,Q3,2023,8,32.68
+ORD-0476,2023-05-05,South,Chennai,Clothing,T-Shirt,Retail,10,4037,20,32296.0,3745.99,Online,5,May,Q2,2023,5,11.6
+ORD-0477,2023-09-12,Central,Nagpur,Electronics,Mobile Phone,Wholesale,14,49216,20,551219.2,130347.47,Cash on Delivery,9,Sep,Q3,2023,9,23.65
+ORD-0478,2023-01-24,Central,Nagpur,Furniture,Chair,Wholesale,4,29207,10,105145.2,25061.56,Cash on Delivery,1,Jan,Q1,2023,1,23.84
+ORD-0479,2023-10-25,North,Chandigarh,Electronics,Smart Watch,Retail,13,25677,0,333801.0,48352.15,Debit Card,10,Oct,Q4,2023,10,14.49
+ORD-0480,2023-05-26,West,Surat,Clothing,Jeans,Retail,5,4585,5,21778.75,5502.06,Debit Card,5,May,Q2,2023,5,25.26
+ORD-0481,2023-04-03,West,Mumbai,Furniture,Sofa,Corporate,14,17442,20,195350.4,67239.19,UPI,4,Apr,Q2,2023,4,34.42
+ORD-0482,2023-10-04,Central,Nagpur,Food,Tea,Retail,9,865,15,6617.25,1484.77,Online,10,Oct,Q4,2023,10,22.44
+ORD-0483,2023-01-28,East,Bhubaneswar,Clothing,Shoes,Retail,9,4012,0,36108.0,11959.52,Cash on Delivery,1,Jan,Q1,2023,1,33.12
+ORD-0484,2023-01-15,West,Mumbai,Electronics,Mobile Phone,Retail,15,47725,10,644287.5,101485.47,UPI,1,Jan,Q1,2023,1,15.75
+ORD-0485,2023-04-27,North,Chandigarh,Food,Tea,Retail,13,649,0,8437.0,2721.96,Cash on Delivery,4,Apr,Q2,2023,4,32.26
+ORD-0486,2023-11-09,West,Pune,Food,Coffee,Retail,5,417,5,1980.75,364.4,Debit Card,11,Nov,Q4,2023,11,18.4
+ORD-0487,2023-01-31,East,Patna,Electronics,Headphones,Corporate,15,59817,20,717804.0,99916.19,Debit Card,1,Jan,Q1,2023,1,13.92
+ORD-0488,2023-03-29,Central,Nagpur,Electronics,Headphones,Corporate,17,69122,15,998812.9,169591.16,Credit Card,3,Mar,Q1,2023,3,16.98
+ORD-0489,2023-05-07,South,Hyderabad,Food,Juice,Corporate,8,477,0,3816.0,1327.27,Debit Card,5,May,Q2,2023,5,34.78
+ORD-0490,2023-01-18,West,Surat,Food,Biscuits,Wholesale,15,621,0,9315.0,2545.7,Cash on Delivery,1,Jan,Q1,2023,1,27.33
+ORD-0491,2023-03-09,East,Bhubaneswar,Clothing,T-Shirt,Retail,1,2797,20,2237.6,641.79,Credit Card,3,Mar,Q1,2023,3,28.68
+ORD-0492,2023-08-26,South,Kochi,Clothing,Jacket,Wholesale,15,879,10,11866.5,2761.69,Credit Card,8,Aug,Q3,2023,8,23.27
+ORD-0493,2023-05-19,Central,Nagpur,Electronics,Smart Watch,Wholesale,11,12184,0,134024.0,26233.69,Debit Card,5,May,Q2,2023,5,19.57
+ORD-0494,2023-01-21,East,Bhubaneswar,Clothing,Saree,Wholesale,3,1977,20,4744.8,609.18,Debit Card,1,Jan,Q1,2023,1,12.84
+ORD-0495,2023-12-26,South,Bangalore,Furniture,Sofa,Wholesale,9,20162,10,163312.2,30426.15,Debit Card,12,Dec,Q4,2023,12,18.63
+ORD-0496,2023-09-27,North,Jaipur,Sports,Yoga Mat,Wholesale,10,13751,0,137510.0,20226.13,Online,9,Sep,Q3,2023,9,14.71
+ORD-0497,2023-02-11,West,Pune,Furniture,Chair,Retail,4,9341,15,31759.4,4370.87,Debit Card,2,Feb,Q1,2023,2,13.76
+ORD-0498,2023-11-18,North,Lucknow,Food,Juice,Retail,5,504,0,2520.0,435.66,Online,11,Nov,Q4,2023,11,17.29
+ORD-0499,2023-04-29,Central,Indore,Food,Juice,Wholesale,11,731,20,6432.8,1997.24,Credit Card,4,Apr,Q2,2023,4,31.05
+ORD-0500,2023-06-05,Central,Nagpur,Furniture,Table,Wholesale,9,26372,0,237348.0,32536.75,Credit Card,6,Jun,Q2,2023,6,13.71
+ORD-0501,2023-03-27,Central,Nagpur,Sports,Badminton Set,Corporate,6,2415,0,14490.0,5048.94,Cash on Delivery,3,Mar,Q1,2023,3,34.84
+ORD-0502,2023-08-14,East,Bhubaneswar,Clothing,Jeans,Retail,18,2896,15,44308.8,10411.09,Debit Card,8,Aug,Q3,2023,8,23.5
+ORD-0503,2023-06-04,North,Delhi,Food,Chips,Wholesale,5,54,20,216.0,74.28,UPI,6,Jun,Q2,2023,6,34.39
+ORD-0504,2023-08-31,East,Patna,Sports,Gym Dumbbells,Retail,11,11608,20,102150.4,13199.78,Credit Card,8,Aug,Q3,2023,8,12.92
+ORD-0505,2023-11-13,South,Kochi,Furniture,Chair,Retail,11,40235,10,398326.5,59322.33,Debit Card,11,Nov,Q4,2023,11,14.89
+ORD-0506,2023-08-17,North,Jaipur,Clothing,Shoes,Wholesale,11,759,5,7931.55,2212.83,UPI,8,Aug,Q3,2023,8,27.9
+ORD-0507,2023-07-17,East,Kolkata,Furniture,Sofa,Wholesale,12,38767,15,395423.4,112846.69,Credit Card,7,Jul,Q3,2023,7,28.54
+ORD-0508,2023-05-28,South,Kochi,Food,Tea,Retail,19,360,20,5472.0,1896.92,Debit Card,5,May,Q2,2023,5,34.67
+ORD-0509,2023-07-12,North,Delhi,Food,Coffee,Wholesale,14,777,5,10334.1,1548.2,UPI,7,Jul,Q3,2023,7,14.98
+ORD-0510,2023-10-11,West,Mumbai,Furniture,Bookshelf,Wholesale,10,32372,0,323720.0,44837.16,Credit Card,10,Oct,Q4,2023,10,13.85
+ORD-0511,2023-03-05,East,Guwahati,Clothing,Shoes,Corporate,8,1277,20,8172.8,2340.62,Credit Card,3,Mar,Q1,2023,3,28.64
+ORD-0512,2023-10-17,West,Ahmedabad,Food,Biscuits,Wholesale,12,216,0,2592.0,353.9,Cash on Delivery,10,Oct,Q4,2023,10,13.65
+ORD-0513,2023-07-02,South,Chennai,Furniture,Sofa,Corporate,14,20996,0,293944.0,67156.39,Cash on Delivery,7,Jul,Q3,2023,7,22.85
+ORD-0514,2023-02-18,Central,Nagpur,Sports,Badminton Set,Corporate,11,11777,10,116592.3,14452.59,UPI,2,Feb,Q1,2023,2,12.4
+ORD-0515,2023-03-15,North,Chandigarh,Sports,Badminton Set,Corporate,12,3171,0,38052.0,5877.86,Cash on Delivery,3,Mar,Q1,2023,3,15.45
+ORD-0516,2023-04-07,Central,Bhopal,Food,Chips,Retail,3,541,10,1460.7,398.42,Credit Card,4,Apr,Q2,2023,4,27.28
+ORD-0517,2023-11-02,Central,Indore,Clothing,Jacket,Wholesale,1,2121,5,2014.95,548.09,Cash on Delivery,11,Nov,Q4,2023,11,27.2
+ORD-0518,2023-04-18,South,Chennai,Food,Biscuits,Corporate,3,93,0,279.0,30.19,Debit Card,4,Apr,Q2,2023,4,10.82
+ORD-0519,2023-10-31,North,Jaipur,Electronics,Tablet,Corporate,2,13683,0,27366.0,8089.19,Cash on Delivery,10,Oct,Q4,2023,10,29.56
+ORD-0520,2023-10-28,South,Bangalore,Furniture,Chair,Corporate,3,39994,5,113982.9,35766.07,Debit Card,10,Oct,Q4,2023,10,31.38
+ORD-0521,2023-05-04,Central,Bhopal,Electronics,Smart Watch,Corporate,1,74315,5,70599.25,22974.06,Online,5,May,Q2,2023,5,32.54
+ORD-0522,2023-02-20,South,Kochi,Furniture,Bookshelf,Corporate,6,13852,15,70645.2,14554.53,Cash on Delivery,2,Feb,Q1,2023,2,20.6
+ORD-0523,2023-07-28,North,Lucknow,Electronics,Headphones,Retail,4,73121,10,263235.6,62987.81,Online,7,Jul,Q3,2023,7,23.93
+ORD-0524,2023-06-17,West,Mumbai,Food,Coffee,Wholesale,15,617,10,8329.5,2884.01,Cash on Delivery,6,Jun,Q2,2023,6,34.62
+ORD-0525,2023-02-05,West,Ahmedabad,Clothing,T-Shirt,Wholesale,16,3547,0,56752.0,7366.66,Credit Card,2,Feb,Q1,2023,2,12.98
+ORD-0526,2023-12-22,Central,Bhopal,Clothing,T-Shirt,Wholesale,12,3074,15,31354.8,4097.78,Credit Card,12,Dec,Q4,2023,12,13.07
+ORD-0527,2023-05-23,Central,Indore,Food,Coffee,Wholesale,16,335,15,4556.0,578.65,Credit Card,5,May,Q2,2023,5,12.7
+ORD-0528,2023-09-12,South,Bangalore,Electronics,Laptop,Wholesale,2,13942,15,23701.4,5952.51,Cash on Delivery,9,Sep,Q3,2023,9,25.11
+ORD-0529,2023-06-05,Central,Bhopal,Electronics,Smart Watch,Corporate,16,66082,15,898715.2,203288.2,UPI,6,Jun,Q2,2023,6,22.62
+ORD-0530,2023-10-04,Central,Bhopal,Electronics,Headphones,Retail,4,55283,15,187962.2,40395.72,Cash on Delivery,10,Oct,Q4,2023,10,21.49
+ORD-0531,2023-10-13,East,Patna,Food,Chips,Corporate,5,832,20,3328.0,894.42,Debit Card,10,Oct,Q4,2023,10,26.88
+ORD-0532,2023-12-17,Central,Raipur,Food,Juice,Corporate,6,319,20,1531.2,524.77,UPI,12,Dec,Q4,2023,12,34.27
+ORD-0533,2023-05-26,East,Kolkata,Electronics,Smart Watch,Corporate,2,21803,20,34884.8,3723.08,UPI,5,May,Q2,2023,5,10.67
+ORD-0534,2023-07-14,North,Jaipur,Furniture,Sofa,Corporate,14,45335,5,602955.5,157986.83,Online,7,Jul,Q3,2023,7,26.2
+ORD-0535,2023-12-19,North,Lucknow,Electronics,Tablet,Wholesale,6,7583,15,38673.3,9359.42,UPI,12,Dec,Q4,2023,12,24.2
+ORD-0536,2023-01-11,West,Mumbai,Furniture,Bed,Corporate,19,39521,15,638264.15,79792.06,Cash on Delivery,1,Jan,Q1,2023,1,12.5
+ORD-0537,2023-06-22,West,Ahmedabad,Clothing,Saree,Corporate,10,3871,0,38710.0,12003.78,Cash on Delivery,6,Jun,Q2,2023,6,31.01
+ORD-0538,2023-05-28,East,Kolkata,Furniture,Bookshelf,Wholesale,13,49035,0,637455.0,158067.27,Online,5,May,Q2,2023,5,24.8
+ORD-0539,2023-10-18,Central,Raipur,Food,Tea,Wholesale,12,873,15,8904.6,2367.41,Cash on Delivery,10,Oct,Q4,2023,10,26.59
+ORD-0540,2023-08-01,West,Ahmedabad,Sports,Yoga Mat,Corporate,15,12023,20,144276.0,45544.68,Credit Card,8,Aug,Q3,2023,8,31.57
+ORD-0541,2023-04-20,West,Ahmedabad,Sports,Yoga Mat,Retail,14,6468,15,76969.2,10539.85,UPI,4,Apr,Q2,2023,4,13.69
+ORD-0542,2023-08-11,West,Ahmedabad,Electronics,Mobile Phone,Retail,14,39987,20,447854.4,71223.39,Online,8,Aug,Q3,2023,8,15.9
+ORD-0543,2023-03-18,South,Chennai,Clothing,Jacket,Wholesale,15,4886,0,73290.0,11029.97,Cash on Delivery,3,Mar,Q1,2023,3,15.05
+ORD-0544,2023-01-15,East,Bhubaneswar,Sports,Football,Retail,2,1875,10,3375.0,845.1,Credit Card,1,Jan,Q1,2023,1,25.04
+ORD-0545,2023-07-06,North,Jaipur,Clothing,Jeans,Corporate,4,4398,20,14073.6,4748.69,UPI,7,Jul,Q3,2023,7,33.74
+ORD-0546,2023-09-12,North,Chandigarh,Sports,Cricket Bat,Retail,11,4071,5,42541.95,5390.21,UPI,9,Sep,Q3,2023,9,12.67
+ORD-0547,2023-08-14,West,Ahmedabad,Sports,Cricket Bat,Corporate,16,5685,20,72768.0,14986.23,Cash on Delivery,8,Aug,Q3,2023,8,20.59
+ORD-0548,2023-05-23,South,Hyderabad,Food,Coffee,Wholesale,10,868,5,8246.0,1346.12,UPI,5,May,Q2,2023,5,16.32
+ORD-0549,2023-11-24,East,Kolkata,Sports,Football,Retail,15,4686,10,63261.0,7753.43,UPI,11,Nov,Q4,2023,11,12.26
+ORD-0550,2023-04-18,South,Kochi,Furniture,Bed,Wholesale,2,34223,15,58179.1,19293.6,Credit Card,4,Apr,Q2,2023,4,33.16
+ORD-0551,2023-02-21,South,Hyderabad,Sports,Cricket Bat,Corporate,12,11890,0,142680.0,41447.66,Cash on Delivery,2,Feb,Q1,2023,2,29.05
+ORD-0552,2023-11-19,West,Pune,Electronics,Headphones,Corporate,7,45048,5,299569.2,48650.31,Cash on Delivery,11,Nov,Q4,2023,11,16.24
+ORD-0553,2023-11-01,West,Ahmedabad,Food,Chips,Retail,5,657,10,2956.5,886.6,Online,11,Nov,Q4,2023,11,29.99
+ORD-0554,2023-08-01,East,Patna,Food,Chips,Retail,19,995,20,15124.0,3881.68,Credit Card,8,Aug,Q3,2023,8,25.67
+ORD-0555,2023-04-12,East,Patna,Electronics,Headphones,Retail,20,61217,5,1163123.0,391752.48,Online,4,Apr,Q2,2023,4,33.68
+ORD-0556,2023-09-27,West,Surat,Food,Biscuits,Wholesale,8,344,15,2339.2,457.36,Cash on Delivery,9,Sep,Q3,2023,9,19.55
+ORD-0557,2023-11-04,South,Hyderabad,Clothing,Shoes,Retail,6,1495,5,8521.5,2168.04,UPI,11,Nov,Q4,2023,11,25.44
+ORD-0558,2023-10-26,West,Mumbai,Electronics,Headphones,Corporate,5,47368,15,201314.0,55786.79,Debit Card,10,Oct,Q4,2023,10,27.71
+ORD-0559,2023-05-12,North,Delhi,Sports,Cricket Bat,Corporate,2,6304,20,10086.4,3377.23,Online,5,May,Q2,2023,5,33.48
+ORD-0560,2023-01-03,East,Guwahati,Furniture,Bed,Wholesale,12,4695,10,50706.0,7223.91,UPI,1,Jan,Q1,2023,1,14.25
+ORD-0561,2023-08-28,South,Chennai,Furniture,Bookshelf,Wholesale,14,9657,5,128438.1,28873.23,UPI,8,Aug,Q3,2023,8,22.48
+ORD-0562,2023-08-09,East,Bhubaneswar,Sports,Badminton Set,Retail,17,12572,15,181665.4,52849.89,Debit Card,8,Aug,Q3,2023,8,29.09
+ORD-0563,2023-12-03,West,Mumbai,Clothing,Jeans,Wholesale,2,1800,5,3420.0,945.6,Online,12,Dec,Q4,2023,12,27.65
+ORD-0564,2023-09-11,North,Jaipur,Furniture,Bookshelf,Retail,16,9372,5,142454.4,18649.21,Cash on Delivery,9,Sep,Q3,2023,9,13.09
+ORD-0565,2023-05-26,South,Bangalore,Sports,Badminton Set,Retail,19,9851,5,177810.55,36291.98,Cash on Delivery,5,May,Q2,2023,5,20.41
+ORD-0566,2023-09-13,North,Lucknow,Electronics,Tablet,Retail,4,56664,10,203990.4,28241.22,Credit Card,9,Sep,Q3,2023,9,13.84
+ORD-0567,2023-12-29,West,Surat,Furniture,Bookshelf,Corporate,1,45002,10,40501.8,13643.22,Debit Card,12,Dec,Q4,2023,12,33.69
+ORD-0568,2023-03-08,South,Chennai,Furniture,Sofa,Retail,2,41471,15,70500.7,11547.38,Credit Card,3,Mar,Q1,2023,3,16.38
+ORD-0569,2023-02-15,North,Chandigarh,Clothing,Shoes,Wholesale,13,1562,15,17260.1,4901.39,Debit Card,2,Feb,Q1,2023,2,28.4
+ORD-0570,2023-03-09,East,Kolkata,Furniture,Bookshelf,Retail,7,27433,20,153624.8,38419.29,Credit Card,3,Mar,Q1,2023,3,25.01
+ORD-0571,2023-07-08,Central,Nagpur,Food,Chips,Corporate,3,524,5,1493.4,391.13,Cash on Delivery,7,Jul,Q3,2023,7,26.19
+ORD-0572,2023-09-11,Central,Bhopal,Furniture,Bed,Corporate,14,21686,10,273243.6,84810.58,Credit Card,9,Sep,Q3,2023,9,31.04
+ORD-0573,2023-06-01,Central,Bhopal,Sports,Cricket Bat,Corporate,2,7266,0,14532.0,3141.3,Debit Card,6,Jun,Q2,2023,6,21.62
+ORD-0574,2023-05-10,East,Bhubaneswar,Sports,Cricket Bat,Retail,17,3441,5,55572.15,17267.79,Online,5,May,Q2,2023,5,31.07
+ORD-0575,2023-08-02,East,Bhubaneswar,Sports,Gym Dumbbells,Corporate,15,3532,0,52980.0,15192.4,UPI,8,Aug,Q3,2023,8,28.68
+ORD-0576,2023-12-11,North,Jaipur,Sports,Cricket Bat,Wholesale,1,11244,15,9557.4,2055.23,Debit Card,12,Dec,Q4,2023,12,21.5
+ORD-0577,2023-09-07,East,Bhubaneswar,Food,Coffee,Retail,3,245,0,735.0,201.4,Online,9,Sep,Q3,2023,9,27.4
+ORD-0578,2023-04-18,West,Pune,Clothing,Shoes,Retail,18,1005,5,17185.5,3754.98,Online,4,Apr,Q2,2023,4,21.85
+ORD-0579,2023-03-27,South,Kochi,Food,Chips,Retail,1,351,15,298.35,33.63,Online,3,Mar,Q1,2023,3,11.27
+ORD-0580,2023-11-19,West,Surat,Food,Juice,Corporate,20,549,15,9333.0,2131.09,Debit Card,11,Nov,Q4,2023,11,22.83
+ORD-0581,2023-12-14,West,Pune,Electronics,Smart Watch,Retail,1,60312,15,51265.2,16522.01,Credit Card,12,Dec,Q4,2023,12,32.23
+ORD-0582,2023-11-15,East,Guwahati,Food,Biscuits,Corporate,6,402,5,2291.4,519.94,UPI,11,Nov,Q4,2023,11,22.69
+ORD-0583,2023-11-05,West,Pune,Furniture,Bed,Retail,14,12618,10,158986.8,43351.63,Credit Card,11,Nov,Q4,2023,11,27.27
+ORD-0584,2023-03-08,South,Bangalore,Clothing,Saree,Retail,16,3707,5,56346.4,13478.49,UPI,3,Mar,Q1,2023,3,23.92
+ORD-0585,2023-05-14,East,Patna,Clothing,Saree,Retail,2,3066,5,5825.4,758.3,Credit Card,5,May,Q2,2023,5,13.02
+ORD-0586,2023-05-13,East,Bhubaneswar,Electronics,Smart Watch,Wholesale,9,24815,0,223335.0,74070.84,Credit Card,5,May,Q2,2023,5,33.17
+ORD-0587,2023-02-26,North,Delhi,Sports,Cricket Bat,Retail,17,14768,5,238503.2,78168.58,UPI,2,Feb,Q1,2023,2,32.77
+ORD-0588,2023-12-29,West,Surat,Electronics,Mobile Phone,Retail,12,48857,15,498341.4,170636.66,Cash on Delivery,12,Dec,Q4,2023,12,34.24
+ORD-0589,2023-08-31,East,Bhubaneswar,Sports,Football,Retail,3,7299,10,19707.3,5071.87,Cash on Delivery,8,Aug,Q3,2023,8,25.74
+ORD-0590,2023-09-29,West,Pune,Clothing,Shoes,Wholesale,14,4058,10,51130.8,17176.63,Cash on Delivery,9,Sep,Q3,2023,9,33.59
+ORD-0591,2023-01-06,Central,Bhopal,Electronics,Tablet,Corporate,11,57645,0,634095.0,168063.1,Cash on Delivery,1,Jan,Q1,2023,1,26.5
+ORD-0592,2023-10-22,North,Lucknow,Food,Chips,Corporate,18,58,10,939.6,305.42,Cash on Delivery,10,Oct,Q4,2023,10,32.51
+ORD-0593,2023-12-25,West,Surat,Clothing,Saree,Retail,20,3128,5,59432.0,19032.72,Online,12,Dec,Q4,2023,12,32.02
+ORD-0594,2023-10-03,East,Guwahati,Clothing,Saree,Corporate,18,2050,10,33210.0,7649.39,Cash on Delivery,10,Oct,Q4,2023,10,23.03
+ORD-0595,2023-01-12,North,Lucknow,Clothing,Jacket,Corporate,14,1204,10,15170.4,2502.19,UPI,1,Jan,Q1,2023,1,16.49
+ORD-0596,2023-03-05,North,Delhi,Food,Coffee,Corporate,19,291,20,4423.2,1067.76,Debit Card,3,Mar,Q1,2023,3,24.14
+ORD-0597,2023-11-01,South,Hyderabad,Furniture,Sofa,Corporate,19,36056,0,685064.0,124655.44,Cash on Delivery,11,Nov,Q4,2023,11,18.2
+ORD-0598,2023-07-04,West,Mumbai,Clothing,Shoes,Retail,14,1055,15,12554.5,1929.58,UPI,7,Jul,Q3,2023,7,15.37
+ORD-0599,2023-12-13,Central,Raipur,Sports,Yoga Mat,Corporate,17,10927,15,157895.15,55125.61,Credit Card,12,Dec,Q4,2023,12,34.91
+ORD-0600,2023-08-02,South,Bangalore,Sports,Football,Retail,16,14643,20,187430.4,24274.96,Credit Card,8,Aug,Q3,2023,8,12.95
+ORD-0601,2023-08-31,North,Chandigarh,Sports,Badminton Set,Retail,4,9867,10,35521.2,3909.84,Online,8,Aug,Q3,2023,8,11.01
+ORD-0602,2023-07-10,East,Bhubaneswar,Furniture,Sofa,Wholesale,16,11315,15,153884.0,17260.05,UPI,7,Jul,Q3,2023,7,11.22
+ORD-0603,2023-04-21,South,Kochi,Electronics,Laptop,Wholesale,18,50698,20,730051.2,129529.68,UPI,4,Apr,Q2,2023,4,17.74
+ORD-0604,2023-07-13,West,Pune,Clothing,Saree,Corporate,15,3978,10,53703.0,6569.42,Debit Card,7,Jul,Q3,2023,7,12.23
+ORD-0605,2023-07-29,West,Pune,Food,Coffee,Corporate,18,711,5,12158.1,3365.39,UPI,7,Jul,Q3,2023,7,27.68
+ORD-0606,2023-10-15,North,Delhi,Clothing,Saree,Retail,18,4971,15,76056.3,17162.84,Online,10,Oct,Q4,2023,10,22.57
+ORD-0607,2023-12-04,Central,Nagpur,Electronics,Tablet,Corporate,7,37150,20,208040.0,37469.62,Online,12,Dec,Q4,2023,12,18.01
+ORD-0608,2023-09-09,North,Lucknow,Food,Tea,Retail,14,441,0,6174.0,794.35,Debit Card,9,Sep,Q3,2023,9,12.87
+ORD-0609,2023-03-28,East,Patna,Clothing,Jacket,Wholesale,3,2813,0,8439.0,2140.29,Cash on Delivery,3,Mar,Q1,2023,3,25.36
+ORD-0610,2023-01-14,North,Lucknow,Food,Biscuits,Retail,11,314,0,3454.0,390.2,Debit Card,1,Jan,Q1,2023,1,11.3
+ORD-0611,2023-10-28,South,Kochi,Sports,Yoga Mat,Wholesale,13,8115,20,84396.0,17028.51,Online,10,Oct,Q4,2023,10,20.18
+ORD-0612,2023-07-28,South,Chennai,Furniture,Bookshelf,Wholesale,19,38353,5,692271.65,121945.87,Credit Card,7,Jul,Q3,2023,7,17.62
+ORD-0613,2023-02-12,Central,Nagpur,Clothing,Jacket,Wholesale,18,2308,15,35312.4,3900.18,Debit Card,2,Feb,Q1,2023,2,11.04
+ORD-0614,2023-05-29,South,Chennai,Electronics,Headphones,Corporate,9,37884,5,323908.2,79775.28,UPI,5,May,Q2,2023,5,24.63
+ORD-0615,2023-01-24,South,Chennai,Furniture,Chair,Corporate,13,49518,15,547173.9,83560.32,UPI,1,Jan,Q1,2023,1,15.27
+ORD-0616,2023-12-16,East,Bhubaneswar,Food,Coffee,Corporate,8,520,10,3744.0,389.26,Cash on Delivery,12,Dec,Q4,2023,12,10.4
+ORD-0617,2023-11-27,North,Jaipur,Electronics,Laptop,Corporate,6,59154,15,301685.4,70755.14,Online,11,Nov,Q4,2023,11,23.45
+ORD-0618,2023-10-03,North,Jaipur,Electronics,Tablet,Wholesale,13,51919,0,674947.0,88546.95,Cash on Delivery,10,Oct,Q4,2023,10,13.12
+ORD-0619,2023-08-16,North,Chandigarh,Electronics,Tablet,Wholesale,12,30101,5,343151.4,54411.63,UPI,8,Aug,Q3,2023,8,15.86
+ORD-0620,2023-01-19,East,Guwahati,Sports,Football,Retail,1,5044,20,4035.2,908.25,Debit Card,1,Jan,Q1,2023,1,22.51
+ORD-0621,2023-04-10,Central,Nagpur,Electronics,Smart Watch,Corporate,5,13526,5,64248.5,20575.63,UPI,4,Apr,Q2,2023,4,32.03
+ORD-0622,2023-04-09,North,Lucknow,Sports,Gym Dumbbells,Corporate,1,14333,15,12183.05,2052.95,Debit Card,4,Apr,Q2,2023,4,16.85
+ORD-0623,2023-08-27,West,Ahmedabad,Sports,Cricket Bat,Retail,8,7854,10,56548.8,5727.82,UPI,8,Aug,Q3,2023,8,10.13
+ORD-0624,2023-02-11,Central,Bhopal,Clothing,Shoes,Retail,3,1912,0,5736.0,1471.28,Online,2,Feb,Q1,2023,2,25.65
+ORD-0625,2023-09-03,West,Mumbai,Sports,Badminton Set,Corporate,9,6083,0,54747.0,16720.2,Cash on Delivery,9,Sep,Q3,2023,9,30.54
+ORD-0626,2023-02-07,Central,Raipur,Electronics,Headphones,Corporate,19,21361,15,344980.15,61516.81,Online,2,Feb,Q1,2023,2,17.83
+ORD-0627,2023-03-07,North,Jaipur,Electronics,Tablet,Wholesale,20,61602,20,985632.0,111426.47,Credit Card,3,Mar,Q1,2023,3,11.31
+ORD-0628,2023-02-19,Central,Raipur,Clothing,Saree,Corporate,20,4014,15,68238.0,21835.11,Online,2,Feb,Q1,2023,2,32.0
+ORD-0629,2023-06-23,North,Jaipur,Sports,Badminton Set,Retail,19,10251,0,194769.0,48345.88,Debit Card,6,Jun,Q2,2023,6,24.82
+ORD-0630,2023-03-06,Central,Indore,Furniture,Bed,Wholesale,16,17935,0,286960.0,33035.64,Debit Card,3,Mar,Q1,2023,3,11.51
+ORD-0631,2023-08-12,Central,Indore,Furniture,Bookshelf,Retail,18,32770,10,530874.0,91716.97,Debit Card,8,Aug,Q3,2023,8,17.28
+ORD-0632,2023-10-28,South,Chennai,Clothing,Saree,Wholesale,18,3757,5,64244.7,19036.73,Cash on Delivery,10,Oct,Q4,2023,10,29.63
+ORD-0633,2023-12-08,West,Surat,Sports,Badminton Set,Wholesale,19,7359,10,125838.9,17689.17,Online,12,Dec,Q4,2023,12,14.06
+ORD-0634,2023-09-11,South,Chennai,Clothing,Jeans,Wholesale,15,2258,10,30483.0,9200.31,Cash on Delivery,9,Sep,Q3,2023,9,30.18
+ORD-0635,2023-07-24,South,Chennai,Furniture,Chair,Corporate,3,38352,10,103550.4,21756.15,Debit Card,7,Jul,Q3,2023,7,21.01
+ORD-0636,2023-07-04,North,Delhi,Clothing,Jeans,Retail,10,2093,10,18837.0,5874.95,Cash on Delivery,7,Jul,Q3,2023,7,31.19
+ORD-0637,2023-04-11,North,Chandigarh,Furniture,Chair,Retail,1,44917,0,44917.0,8291.49,UPI,4,Apr,Q2,2023,4,18.46
+ORD-0638,2023-08-22,South,Hyderabad,Furniture,Table,Retail,17,9765,5,157704.75,47110.28,Debit Card,8,Aug,Q3,2023,8,29.87
+ORD-0639,2023-07-13,East,Bhubaneswar,Sports,Gym Dumbbells,Retail,8,13436,5,102113.6,18576.52,UPI,7,Jul,Q3,2023,7,18.19
+ORD-0640,2023-03-06,Central,Raipur,Clothing,T-Shirt,Corporate,16,1671,20,21388.8,4140.16,Credit Card,3,Mar,Q1,2023,3,19.36
+ORD-0641,2023-04-02,East,Bhubaneswar,Sports,Gym Dumbbells,Retail,16,10954,20,140211.2,36796.23,Cash on Delivery,4,Apr,Q2,2023,4,26.24
+ORD-0642,2023-04-14,West,Pune,Food,Tea,Retail,10,210,10,1890.0,309.27,Cash on Delivery,4,Apr,Q2,2023,4,16.36
+ORD-0643,2023-02-13,East,Guwahati,Sports,Badminton Set,Wholesale,8,6011,15,40874.8,8697.66,Credit Card,2,Feb,Q1,2023,2,21.28
+ORD-0644,2023-07-08,West,Ahmedabad,Furniture,Bed,Retail,1,17321,0,17321.0,3287.06,UPI,7,Jul,Q3,2023,7,18.98
+ORD-0645,2023-09-14,Central,Bhopal,Furniture,Table,Corporate,4,25608,5,97310.4,17850.57,UPI,9,Sep,Q3,2023,9,18.34
+ORD-0646,2023-05-09,East,Bhubaneswar,Clothing,Saree,Wholesale,5,2439,10,10975.5,3353.86,Credit Card,5,May,Q2,2023,5,30.56
+ORD-0647,2023-10-24,North,Jaipur,Sports,Football,Corporate,13,3938,15,43514.9,6894.1,Debit Card,10,Oct,Q4,2023,10,15.84
+ORD-0648,2023-08-28,West,Ahmedabad,Electronics,Tablet,Retail,7,61202,20,342731.2,36852.52,Debit Card,8,Aug,Q3,2023,8,10.75
+ORD-0649,2023-03-07,East,Kolkata,Food,Coffee,Corporate,11,752,15,7031.2,2044.04,Debit Card,3,Mar,Q1,2023,3,29.07
+ORD-0650,2023-06-03,East,Kolkata,Sports,Cricket Bat,Corporate,5,13593,20,54372.0,17857.83,Credit Card,6,Jun,Q2,2023,6,32.84
+ORD-0651,2023-07-15,South,Kochi,Electronics,Smart Watch,Wholesale,13,29685,15,328019.25,85203.27,Online,7,Jul,Q3,2023,7,25.98
+ORD-0652,2023-03-29,North,Chandigarh,Electronics,Smart Watch,Wholesale,16,8517,10,122644.8,18577.38,Debit Card,3,Mar,Q1,2023,3,15.15
+ORD-0653,2023-02-05,West,Mumbai,Furniture,Bookshelf,Wholesale,1,28926,0,28926.0,3826.46,Credit Card,2,Feb,Q1,2023,2,13.23
+ORD-0654,2023-02-05,West,Pune,Clothing,Jeans,Corporate,10,4189,10,37701.0,9307.36,Credit Card,2,Feb,Q1,2023,2,24.69
+ORD-0655,2023-05-22,South,Chennai,Clothing,Shoes,Corporate,3,2322,15,5921.1,1273.34,Online,5,May,Q2,2023,5,21.51
+ORD-0656,2023-02-16,East,Guwahati,Furniture,Sofa,Corporate,13,18327,15,202513.35,43430.41,Cash on Delivery,2,Feb,Q1,2023,2,21.45
+ORD-0657,2023-12-24,Central,Bhopal,Food,Biscuits,Corporate,8,600,0,4800.0,1317.65,Cash on Delivery,12,Dec,Q4,2023,12,27.45
+ORD-0658,2023-09-10,West,Mumbai,Furniture,Chair,Retail,4,28876,10,103953.6,15784.63,Credit Card,9,Sep,Q3,2023,9,15.18
+ORD-0659,2023-01-14,North,Jaipur,Food,Coffee,Retail,13,60,0,780.0,216.27,UPI,1,Jan,Q1,2023,1,27.73
+ORD-0660,2023-12-10,West,Surat,Food,Biscuits,Retail,3,498,15,1269.9,387.45,Cash on Delivery,12,Dec,Q4,2023,12,30.51
+ORD-0661,2023-01-10,Central,Bhopal,Clothing,Jacket,Retail,4,3501,0,14004.0,3771.92,Credit Card,1,Jan,Q1,2023,1,26.93
+ORD-0662,2023-07-03,South,Bangalore,Electronics,Smart Watch,Wholesale,7,62941,0,440587.0,87084.05,Credit Card,7,Jul,Q3,2023,7,19.77
+ORD-0663,2023-01-27,Central,Bhopal,Electronics,Headphones,Retail,7,37728,0,264096.0,54250.78,UPI,1,Jan,Q1,2023,1,20.54
+ORD-0664,2023-04-09,North,Chandigarh,Electronics,Mobile Phone,Corporate,6,10768,10,58147.2,10505.45,Cash on Delivery,4,Apr,Q2,2023,4,18.07
+ORD-0665,2023-11-16,South,Kochi,Food,Biscuits,Wholesale,8,381,0,3048.0,611.23,Online,11,Nov,Q4,2023,11,20.05
+ORD-0666,2023-07-19,South,Kochi,Clothing,T-Shirt,Corporate,9,659,15,5041.35,884.17,Credit Card,7,Jul,Q3,2023,7,17.54
+ORD-0667,2023-02-22,Central,Nagpur,Furniture,Chair,Corporate,20,46426,5,882094.0,161433.47,UPI,2,Feb,Q1,2023,2,18.3
+ORD-0668,2023-12-08,West,Mumbai,Furniture,Chair,Corporate,20,35490,5,674310.0,152296.29,Online,12,Dec,Q4,2023,12,22.59
+ORD-0669,2023-04-30,North,Delhi,Furniture,Table,Retail,14,5927,15,70531.3,12283.29,Credit Card,4,Apr,Q2,2023,4,17.42
+ORD-0670,2023-04-15,North,Chandigarh,Sports,Gym Dumbbells,Wholesale,11,13393,0,147323.0,33916.44,UPI,4,Apr,Q2,2023,4,23.02
+ORD-0671,2023-01-13,South,Hyderabad,Furniture,Table,Wholesale,7,45581,5,303113.65,76389.43,Debit Card,1,Jan,Q1,2023,1,25.2
+ORD-0672,2023-06-14,South,Kochi,Electronics,Laptop,Retail,16,14173,5,215429.6,28305.35,Debit Card,6,Jun,Q2,2023,6,13.14
+ORD-0673,2023-10-09,South,Bangalore,Sports,Cricket Bat,Corporate,14,3736,5,49688.8,10236.1,Cash on Delivery,10,Oct,Q4,2023,10,20.6
+ORD-0674,2023-06-05,East,Guwahati,Clothing,Jacket,Corporate,16,3245,15,44132.0,9282.9,Debit Card,6,Jun,Q2,2023,6,21.03
+ORD-0675,2023-08-10,South,Kochi,Electronics,Headphones,Wholesale,14,15909,20,178180.8,50186.77,Credit Card,8,Aug,Q3,2023,8,28.17
+ORD-0676,2023-08-26,East,Guwahati,Furniture,Bed,Retail,18,23838,15,364721.4,54317.57,Online,8,Aug,Q3,2023,8,14.89
+ORD-0677,2023-01-07,Central,Indore,Food,Chips,Retail,14,551,20,6171.2,727.02,Online,1,Jan,Q1,2023,1,11.78
+ORD-0678,2023-07-17,Central,Nagpur,Clothing,Shoes,Corporate,9,4474,10,36239.4,9933.72,Credit Card,7,Jul,Q3,2023,7,27.41
+ORD-0679,2023-08-06,South,Bangalore,Food,Biscuits,Corporate,12,669,5,7626.6,1247.5,Debit Card,8,Aug,Q3,2023,8,16.36
+ORD-0680,2023-12-06,South,Chennai,Electronics,Laptop,Wholesale,13,57122,15,631198.1,89286.7,UPI,12,Dec,Q4,2023,12,14.15
+ORD-0681,2023-12-21,East,Guwahati,Sports,Badminton Set,Wholesale,14,13225,10,166635.0,50583.22,Cash on Delivery,12,Dec,Q4,2023,12,30.36
+ORD-0682,2023-07-23,East,Kolkata,Clothing,Shoes,Corporate,1,872,15,741.2,195.4,Credit Card,7,Jul,Q3,2023,7,26.36
+ORD-0683,2023-03-29,South,Hyderabad,Clothing,Jeans,Retail,7,1790,20,10024.0,3043.21,Cash on Delivery,3,Mar,Q1,2023,3,30.36
+ORD-0684,2023-01-31,South,Bangalore,Furniture,Bed,Retail,15,7230,15,92182.5,12091.61,UPI,1,Jan,Q1,2023,1,13.12
+ORD-0685,2023-01-16,Central,Nagpur,Food,Chips,Retail,4,819,20,2620.8,779.17,Online,1,Jan,Q1,2023,1,29.73
+ORD-0686,2023-04-19,Central,Bhopal,Food,Juice,Wholesale,17,825,20,11220.0,2326.62,UPI,4,Apr,Q2,2023,4,20.74
+ORD-0687,2023-06-11,South,Hyderabad,Food,Chips,Corporate,20,875,0,17500.0,3749.02,Credit Card,6,Jun,Q2,2023,6,21.42
+ORD-0688,2023-03-13,North,Delhi,Sports,Badminton Set,Corporate,8,11295,15,76806.0,17567.72,Cash on Delivery,3,Mar,Q1,2023,3,22.87
+ORD-0689,2023-01-02,East,Kolkata,Furniture,Chair,Wholesale,11,41764,20,367523.2,109702.03,Credit Card,1,Jan,Q1,2023,1,29.85
+ORD-0690,2023-09-01,North,Jaipur,Furniture,Bookshelf,Wholesale,7,39479,20,221082.4,23862.85,Online,9,Sep,Q3,2023,9,10.79
+ORD-0691,2023-06-04,Central,Raipur,Clothing,Shoes,Corporate,4,4729,5,17970.2,5181.04,Online,6,Jun,Q2,2023,6,28.83
+ORD-0692,2023-02-24,West,Mumbai,Clothing,Jacket,Corporate,13,2105,15,23260.25,7859.08,Online,2,Feb,Q1,2023,2,33.79
+ORD-0693,2023-12-07,South,Kochi,Electronics,Tablet,Corporate,8,13476,15,91636.8,24144.46,Credit Card,12,Dec,Q4,2023,12,26.35
+ORD-0694,2023-04-30,South,Hyderabad,Electronics,Tablet,Retail,3,19599,5,55857.15,15983.77,Debit Card,4,Apr,Q2,2023,4,28.62
+ORD-0695,2023-07-08,South,Hyderabad,Food,Juice,Wholesale,1,598,15,508.3,175.34,UPI,7,Jul,Q3,2023,7,34.5
+ORD-0696,2023-12-14,South,Bangalore,Electronics,Headphones,Wholesale,1,75555,10,67999.5,21032.53,Credit Card,12,Dec,Q4,2023,12,30.93
+ORD-0697,2023-03-17,Central,Indore,Clothing,T-Shirt,Corporate,20,2830,10,50940.0,17788.87,Debit Card,3,Mar,Q1,2023,3,34.92
+ORD-0698,2023-09-02,South,Kochi,Furniture,Bed,Retail,2,48973,5,93048.7,25597.87,Cash on Delivery,9,Sep,Q3,2023,9,27.51
+ORD-0699,2023-09-07,West,Ahmedabad,Clothing,T-Shirt,Wholesale,18,3064,10,49636.8,14366.31,Online,9,Sep,Q3,2023,9,28.94
+ORD-0700,2023-09-28,East,Bhubaneswar,Clothing,Saree,Retail,13,1372,20,14268.8,4515.56,UPI,9,Sep,Q3,2023,9,31.65
+ORD-0701,2023-08-23,South,Bangalore,Food,Chips,Retail,10,873,5,8293.5,2353.94,UPI,8,Aug,Q3,2023,8,28.38
+ORD-0702,2023-10-22,North,Chandigarh,Food,Chips,Corporate,6,535,0,3210.0,415.17,UPI,10,Oct,Q4,2023,10,12.93
+ORD-0703,2023-10-31,West,Pune,Food,Tea,Corporate,2,550,20,880.0,298.0,Credit Card,10,Oct,Q4,2023,10,33.86
+ORD-0704,2023-12-21,North,Jaipur,Food,Coffee,Corporate,15,169,0,2535.0,563.54,Debit Card,12,Dec,Q4,2023,12,22.23
+ORD-0705,2023-04-26,North,Jaipur,Furniture,Chair,Retail,19,33731,15,544755.65,95109.34,Online,4,Apr,Q2,2023,4,17.46
+ORD-0706,2023-06-16,North,Chandigarh,Food,Biscuits,Corporate,13,550,20,5720.0,1769.12,Online,6,Jun,Q2,2023,6,30.93
+ORD-0707,2023-04-17,North,Chandigarh,Sports,Football,Corporate,1,1141,5,1083.95,264.23,Cash on Delivery,4,Apr,Q2,2023,4,24.38
+ORD-0708,2023-02-14,Central,Indore,Electronics,Laptop,Corporate,4,71341,15,242559.4,83507.33,Online,2,Feb,Q1,2023,2,34.43
+ORD-0709,2023-05-08,East,Kolkata,Sports,Badminton Set,Wholesale,18,11888,10,192585.6,44423.06,Debit Card,5,May,Q2,2023,5,23.07
+ORD-0710,2023-10-03,Central,Nagpur,Electronics,Laptop,Corporate,8,9814,5,74586.4,25311.32,Debit Card,10,Oct,Q4,2023,10,33.94
+ORD-0711,2023-04-21,Central,Indore,Furniture,Table,Retail,20,38034,15,646578.0,169689.38,Credit Card,4,Apr,Q2,2023,4,26.24
+ORD-0712,2023-08-22,North,Lucknow,Food,Tea,Corporate,18,800,5,13680.0,3811.4,Debit Card,8,Aug,Q3,2023,8,27.86
+ORD-0713,2023-11-06,South,Kochi,Clothing,Jacket,Retail,14,512,10,6451.2,846.11,Debit Card,11,Nov,Q4,2023,11,13.12
+ORD-0714,2023-07-28,North,Lucknow,Electronics,Tablet,Retail,11,40815,0,448965.0,87228.96,Credit Card,7,Jul,Q3,2023,7,19.43
+ORD-0715,2023-02-23,North,Chandigarh,Sports,Badminton Set,Corporate,19,11976,20,182035.2,57586.76,UPI,2,Feb,Q1,2023,2,31.63
+ORD-0716,2023-11-08,North,Delhi,Clothing,Jacket,Wholesale,13,3127,20,32520.8,8086.43,Credit Card,11,Nov,Q4,2023,11,24.87
+ORD-0717,2023-10-31,South,Hyderabad,Electronics,Smart Watch,Corporate,5,21563,10,97033.5,10985.76,UPI,10,Oct,Q4,2023,10,11.32
+ORD-0718,2023-12-29,South,Kochi,Food,Tea,Corporate,15,343,15,4373.25,1006.5,Cash on Delivery,12,Dec,Q4,2023,12,23.01
+ORD-0719,2023-06-06,North,Lucknow,Food,Coffee,Retail,3,295,5,840.75,205.0,UPI,6,Jun,Q2,2023,6,24.38
+ORD-0720,2023-10-11,West,Mumbai,Food,Juice,Wholesale,5,751,20,3004.0,824.51,Online,10,Oct,Q4,2023,10,27.45
+ORD-0721,2023-11-12,South,Chennai,Food,Juice,Retail,12,673,20,6460.8,1370.74,Debit Card,11,Nov,Q4,2023,11,21.22
+ORD-0722,2023-04-26,South,Chennai,Furniture,Table,Retail,17,29703,5,479703.45,92736.71,UPI,4,Apr,Q2,2023,4,19.33
+ORD-0723,2023-12-14,South,Chennai,Furniture,Sofa,Wholesale,16,15963,20,204326.4,40539.45,Debit Card,12,Dec,Q4,2023,12,19.84
+ORD-0724,2023-01-19,West,Surat,Electronics,Tablet,Corporate,1,65339,0,65339.0,12246.52,Cash on Delivery,1,Jan,Q1,2023,1,18.74
+ORD-0725,2023-07-25,East,Kolkata,Electronics,Headphones,Wholesale,16,30892,15,420131.2,55020.66,Online,7,Jul,Q3,2023,7,13.1
+ORD-0726,2023-03-21,East,Patna,Food,Chips,Retail,12,963,20,9244.8,2800.12,Credit Card,3,Mar,Q1,2023,3,30.29
+ORD-0727,2023-12-03,West,Pune,Clothing,Jacket,Retail,14,3242,5,43118.6,7382.98,Credit Card,12,Dec,Q4,2023,12,17.12
+ORD-0728,2023-08-04,East,Kolkata,Clothing,Jeans,Corporate,16,1273,15,17312.8,5193.06,Cash on Delivery,8,Aug,Q3,2023,8,30.0
+ORD-0729,2023-06-16,West,Surat,Clothing,T-Shirt,Retail,4,1333,0,5332.0,1556.12,Online,6,Jun,Q2,2023,6,29.18
+ORD-0730,2023-12-14,East,Guwahati,Sports,Cricket Bat,Retail,14,1853,15,22050.7,3570.82,Debit Card,12,Dec,Q4,2023,12,16.19
+ORD-0731,2023-04-06,South,Hyderabad,Electronics,Tablet,Corporate,8,61250,0,490000.0,134890.26,Debit Card,4,Apr,Q2,2023,4,27.53
+ORD-0732,2023-04-03,South,Bangalore,Clothing,T-Shirt,Retail,5,614,15,2609.5,272.47,Online,4,Apr,Q2,2023,4,10.44
+ORD-0733,2023-01-27,West,Surat,Sports,Badminton Set,Retail,8,1505,20,9632.0,1991.59,UPI,1,Jan,Q1,2023,1,20.68
+ORD-0734,2023-02-26,East,Bhubaneswar,Furniture,Sofa,Corporate,14,5116,0,71624.0,8095.85,UPI,2,Feb,Q1,2023,2,11.3
+ORD-0735,2023-04-19,East,Guwahati,Furniture,Bookshelf,Retail,4,18532,10,66715.2,11747.82,Online,4,Apr,Q2,2023,4,17.61
+ORD-0736,2023-12-16,Central,Nagpur,Furniture,Sofa,Retail,12,17614,5,200799.6,49413.13,Online,12,Dec,Q4,2023,12,24.61
+ORD-0737,2023-03-08,Central,Bhopal,Electronics,Smart Watch,Corporate,7,30287,20,169607.2,31500.21,Credit Card,3,Mar,Q1,2023,3,18.57
+ORD-0738,2023-04-14,Central,Nagpur,Electronics,Mobile Phone,Wholesale,7,59815,20,334964.0,115154.44,Credit Card,4,Apr,Q2,2023,4,34.38
+ORD-0739,2023-11-19,North,Jaipur,Electronics,Headphones,Retail,14,73650,10,927990.0,254433.1,UPI,11,Nov,Q4,2023,11,27.42
+ORD-0740,2023-01-24,Central,Bhopal,Clothing,Shoes,Wholesale,16,4506,20,57676.8,11306.82,Credit Card,1,Jan,Q1,2023,1,19.6
+ORD-0741,2023-11-07,East,Patna,Clothing,T-Shirt,Corporate,6,2084,20,10003.2,2139.29,Debit Card,11,Nov,Q4,2023,11,21.39
+ORD-0742,2023-05-13,East,Patna,Furniture,Sofa,Corporate,18,16675,5,285142.5,49318.48,Cash on Delivery,5,May,Q2,2023,5,17.3
+ORD-0743,2023-05-23,South,Hyderabad,Electronics,Mobile Phone,Wholesale,7,75070,20,420392.0,144217.43,Online,5,May,Q2,2023,5,34.31
+ORD-0744,2023-12-28,Central,Indore,Clothing,Shoes,Retail,20,2959,0,59180.0,18108.07,UPI,12,Dec,Q4,2023,12,30.6
+ORD-0745,2023-04-01,East,Kolkata,Sports,Yoga Mat,Wholesale,4,10401,20,33283.2,5043.73,Cash on Delivery,4,Apr,Q2,2023,4,15.15
+ORD-0746,2023-06-16,East,Patna,Sports,Gym Dumbbells,Wholesale,5,7609,10,34240.5,4693.81,Online,6,Jun,Q2,2023,6,13.71
+ORD-0747,2023-09-11,South,Kochi,Clothing,Jeans,Retail,7,4318,10,27203.4,2863.48,Cash on Delivery,9,Sep,Q3,2023,9,10.53
+ORD-0748,2023-07-21,Central,Nagpur,Electronics,Mobile Phone,Corporate,3,60888,15,155264.4,19417.13,Cash on Delivery,7,Jul,Q3,2023,7,12.51
+ORD-0749,2023-01-07,Central,Bhopal,Food,Chips,Wholesale,1,94,5,89.3,26.12,Cash on Delivery,1,Jan,Q1,2023,1,29.25
+ORD-0750,2023-11-18,Central,Bhopal,Electronics,Laptop,Retail,18,49353,20,710683.2,229620.02,UPI,11,Nov,Q4,2023,11,32.31
+ORD-0751,2023-06-19,West,Pune,Clothing,T-Shirt,Wholesale,18,4753,0,85554.0,10754.47,Online,6,Jun,Q2,2023,6,12.57
+ORD-0752,2023-09-19,West,Pune,Electronics,Mobile Phone,Corporate,1,34710,10,31239.0,4888.0,Credit Card,9,Sep,Q3,2023,9,15.65
+ORD-0753,2023-12-18,North,Jaipur,Clothing,T-Shirt,Retail,8,2608,10,18777.6,2433.35,Online,12,Dec,Q4,2023,12,12.96
+ORD-0754,2023-11-06,South,Bangalore,Food,Juice,Wholesale,11,964,10,9543.6,2444.97,UPI,11,Nov,Q4,2023,11,25.62
+ORD-0755,2023-02-23,East,Guwahati,Furniture,Sofa,Corporate,3,44982,5,128198.7,25338.46,Credit Card,2,Feb,Q1,2023,2,19.76
+ORD-0756,2023-02-04,North,Jaipur,Furniture,Table,Wholesale,3,13919,10,37581.3,6758.21,Credit Card,2,Feb,Q1,2023,2,17.98
+ORD-0757,2023-12-22,West,Ahmedabad,Clothing,Jeans,Retail,13,4800,15,53040.0,12364.61,Credit Card,12,Dec,Q4,2023,12,23.31
+ORD-0758,2023-02-12,Central,Raipur,Sports,Yoga Mat,Wholesale,8,3830,0,30640.0,5839.97,Cash on Delivery,2,Feb,Q1,2023,2,19.06
+ORD-0759,2023-02-26,North,Lucknow,Furniture,Table,Retail,10,38143,5,362358.5,55326.47,Online,2,Feb,Q1,2023,2,15.27
+ORD-0760,2023-03-12,North,Chandigarh,Food,Biscuits,Corporate,14,158,20,1769.6,209.6,Cash on Delivery,3,Mar,Q1,2023,3,11.84
+ORD-0761,2023-01-16,South,Hyderabad,Clothing,T-Shirt,Retail,8,402,15,2733.6,375.68,Credit Card,1,Jan,Q1,2023,1,13.74
+ORD-0762,2023-03-13,Central,Indore,Food,Chips,Retail,11,163,0,1793.0,574.28,Debit Card,3,Mar,Q1,2023,3,32.03
+ORD-0763,2023-03-30,Central,Nagpur,Electronics,Headphones,Corporate,14,64545,20,722904.0,162991.8,Cash on Delivery,3,Mar,Q1,2023,3,22.55
+ORD-0764,2023-08-05,South,Hyderabad,Electronics,Smart Watch,Corporate,13,21401,5,264302.35,52351.09,Debit Card,8,Aug,Q3,2023,8,19.81
+ORD-0765,2023-11-06,North,Jaipur,Food,Coffee,Retail,13,872,15,9635.6,1432.65,Online,11,Nov,Q4,2023,11,14.87
+ORD-0766,2023-02-09,East,Bhubaneswar,Electronics,Mobile Phone,Wholesale,10,26333,20,210664.0,21644.52,Cash on Delivery,2,Feb,Q1,2023,2,10.27
+ORD-0767,2023-10-10,South,Chennai,Clothing,Jacket,Wholesale,3,4926,15,12561.3,1399.58,Online,10,Oct,Q4,2023,10,11.14
+ORD-0768,2023-06-08,North,Lucknow,Furniture,Bed,Retail,17,27601,5,445756.15,122879.01,UPI,6,Jun,Q2,2023,6,27.57
+ORD-0769,2023-07-28,Central,Bhopal,Sports,Football,Retail,1,14459,0,14459.0,2494.61,Credit Card,7,Jul,Q3,2023,7,17.25
+ORD-0770,2023-02-10,North,Chandigarh,Clothing,Jeans,Wholesale,6,4529,20,21739.2,7229.52,Credit Card,2,Feb,Q1,2023,2,33.26
+ORD-0771,2023-03-09,East,Bhubaneswar,Furniture,Bookshelf,Retail,14,17670,20,197904.0,23501.02,Debit Card,3,Mar,Q1,2023,3,11.87
+ORD-0772,2023-11-18,West,Mumbai,Electronics,Mobile Phone,Wholesale,10,76714,10,690426.0,98336.97,Cash on Delivery,11,Nov,Q4,2023,11,14.24
+ORD-0773,2023-02-04,East,Bhubaneswar,Furniture,Chair,Retail,3,18904,15,48205.2,12657.38,Online,2,Feb,Q1,2023,2,26.26
+ORD-0774,2023-10-19,West,Mumbai,Furniture,Sofa,Wholesale,13,30890,20,321256.0,108588.14,Online,10,Oct,Q4,2023,10,33.8
+ORD-0775,2023-12-16,West,Surat,Furniture,Chair,Retail,20,47858,0,957160.0,132701.2,UPI,12,Dec,Q4,2023,12,13.86
+ORD-0776,2023-07-12,South,Kochi,Electronics,Mobile Phone,Wholesale,13,65591,20,682146.4,221719.16,Online,7,Jul,Q3,2023,7,32.5
+ORD-0777,2023-02-13,South,Chennai,Food,Chips,Corporate,7,374,20,2094.4,464.06,Credit Card,2,Feb,Q1,2023,2,22.16
+ORD-0778,2023-02-28,East,Guwahati,Electronics,Smart Watch,Corporate,5,66599,20,266396.0,28725.7,Credit Card,2,Feb,Q1,2023,2,10.78
+ORD-0779,2023-02-01,East,Guwahati,Food,Tea,Retail,2,483,10,869.4,225.11,Cash on Delivery,2,Feb,Q1,2023,2,25.89
+ORD-0780,2023-02-05,East,Guwahati,Electronics,Tablet,Retail,15,60013,5,855185.25,263086.86,Credit Card,2,Feb,Q1,2023,2,30.76
+ORD-0781,2023-06-25,East,Patna,Clothing,Jacket,Wholesale,14,4195,5,55793.5,19047.76,UPI,6,Jun,Q2,2023,6,34.14
+ORD-0782,2023-12-21,Central,Raipur,Electronics,Smart Watch,Corporate,20,31025,20,496400.0,67587.0,UPI,12,Dec,Q4,2023,12,13.62
+ORD-0783,2023-01-08,South,Kochi,Clothing,Shoes,Retail,11,3629,0,39919.0,13854.27,Credit Card,1,Jan,Q1,2023,1,34.71
+ORD-0784,2023-11-24,Central,Bhopal,Electronics,Mobile Phone,Retail,7,60073,5,399485.45,74712.32,Debit Card,11,Nov,Q4,2023,11,18.7
+ORD-0785,2023-01-08,East,Bhubaneswar,Electronics,Tablet,Wholesale,10,70809,15,601876.5,122489.95,UPI,1,Jan,Q1,2023,1,20.35
+ORD-0786,2023-10-05,West,Ahmedabad,Electronics,Mobile Phone,Wholesale,15,61149,5,871373.25,205374.59,UPI,10,Oct,Q4,2023,10,23.57
+ORD-0787,2023-12-04,West,Ahmedabad,Sports,Cricket Bat,Corporate,3,10596,15,27019.8,3402.3,Debit Card,12,Dec,Q4,2023,12,12.59
+ORD-0788,2023-10-06,North,Jaipur,Sports,Yoga Mat,Retail,2,13228,15,22487.6,5349.73,Cash on Delivery,10,Oct,Q4,2023,10,23.79
+ORD-0789,2023-08-29,North,Lucknow,Food,Chips,Wholesale,13,569,10,6657.3,2129.68,UPI,8,Aug,Q3,2023,8,31.99
+ORD-0790,2023-08-01,South,Chennai,Food,Biscuits,Corporate,1,910,20,728.0,222.05,UPI,8,Aug,Q3,2023,8,30.5
+ORD-0791,2023-06-21,South,Kochi,Clothing,Saree,Corporate,13,3522,15,38918.1,5145.66,Credit Card,6,Jun,Q2,2023,6,13.22
+ORD-0792,2023-03-30,West,Ahmedabad,Sports,Football,Corporate,14,2569,20,28772.8,3728.76,Credit Card,3,Mar,Q1,2023,3,12.96
+ORD-0793,2023-11-18,East,Patna,Furniture,Table,Corporate,3,30666,20,73598.4,10175.87,Debit Card,11,Nov,Q4,2023,11,13.83
+ORD-0794,2023-02-10,Central,Raipur,Electronics,Mobile Phone,Retail,15,51939,10,701176.5,104094.72,Credit Card,2,Feb,Q1,2023,2,14.85
+ORD-0795,2023-05-14,North,Lucknow,Electronics,Mobile Phone,Wholesale,1,18555,0,18555.0,2352.2,UPI,5,May,Q2,2023,5,12.68
+ORD-0796,2023-04-03,North,Delhi,Food,Coffee,Corporate,7,864,15,5140.8,608.64,Online,4,Apr,Q2,2023,4,11.84
+ORD-0797,2023-04-18,West,Surat,Furniture,Bed,Retail,6,2664,20,12787.2,3296.58,Online,4,Apr,Q2,2023,4,25.78
+ORD-0798,2023-06-25,East,Guwahati,Sports,Yoga Mat,Retail,18,4669,0,84042.0,12455.98,Debit Card,6,Jun,Q2,2023,6,14.82
+ORD-0799,2023-01-12,Central,Nagpur,Clothing,Jacket,Retail,4,541,0,2164.0,610.11,UPI,1,Jan,Q1,2023,1,28.19
+ORD-0800,2023-05-21,West,Pune,Electronics,Tablet,Wholesale,18,43577,15,666728.1,220411.66,Cash on Delivery,5,May,Q2,2023,5,33.06
+ORD-0801,2023-04-12,East,Guwahati,Electronics,Smart Watch,Wholesale,19,45840,15,740316.0,237429.95,Debit Card,4,Apr,Q2,2023,4,32.07
+ORD-0802,2023-05-20,East,Kolkata,Sports,Gym Dumbbells,Retail,14,10866,0,152124.0,32303.66,Debit Card,5,May,Q2,2023,5,21.24
+ORD-0803,2023-05-10,Central,Raipur,Furniture,Bookshelf,Retail,17,3962,10,60618.6,12569.07,UPI,5,May,Q2,2023,5,20.73
+ORD-0804,2023-05-06,North,Chandigarh,Furniture,Sofa,Retail,5,2631,0,13155.0,3672.88,Credit Card,5,May,Q2,2023,5,27.92
+ORD-0805,2023-10-18,East,Patna,Sports,Cricket Bat,Corporate,13,2186,20,22734.4,3853.76,Online,10,Oct,Q4,2023,10,16.95
+ORD-0806,2023-10-21,West,Surat,Furniture,Sofa,Retail,7,34370,10,216531.0,44455.83,Credit Card,10,Oct,Q4,2023,10,20.53
+ORD-0807,2023-03-29,Central,Indore,Sports,Gym Dumbbells,Wholesale,8,13333,20,85331.2,29608.96,UPI,3,Mar,Q1,2023,3,34.7
+ORD-0808,2023-03-09,West,Mumbai,Sports,Yoga Mat,Wholesale,2,2058,15,3498.6,982.45,UPI,3,Mar,Q1,2023,3,28.08
+ORD-0809,2023-06-27,West,Mumbai,Sports,Badminton Set,Retail,16,7947,15,108079.2,33738.88,UPI,6,Jun,Q2,2023,6,31.22
+ORD-0810,2023-11-13,North,Delhi,Clothing,T-Shirt,Retail,1,1161,15,986.85,154.53,Cash on Delivery,11,Nov,Q4,2023,11,15.66
+ORD-0811,2023-07-08,Central,Bhopal,Electronics,Tablet,Wholesale,2,19523,10,35141.4,9557.77,UPI,7,Jul,Q3,2023,7,27.2
+ORD-0812,2023-12-24,South,Bangalore,Sports,Gym Dumbbells,Corporate,4,10070,15,34238.0,8875.38,Online,12,Dec,Q4,2023,12,25.92
+ORD-0813,2023-09-25,Central,Nagpur,Sports,Gym Dumbbells,Wholesale,16,4200,0,67200.0,11152.04,Online,9,Sep,Q3,2023,9,16.6
+ORD-0814,2023-06-30,Central,Nagpur,Clothing,T-Shirt,Wholesale,3,793,5,2260.05,490.52,Cash on Delivery,6,Jun,Q2,2023,6,21.7
+ORD-0815,2023-09-07,North,Lucknow,Clothing,Saree,Retail,17,2867,5,46302.05,14444.01,Cash on Delivery,9,Sep,Q3,2023,9,31.2
+ORD-0816,2023-04-23,East,Guwahati,Food,Juice,Wholesale,17,120,15,1734.0,244.58,Debit Card,4,Apr,Q2,2023,4,14.1
+ORD-0817,2023-11-28,North,Chandigarh,Food,Biscuits,Corporate,4,241,0,964.0,211.17,Credit Card,11,Nov,Q4,2023,11,21.91
+ORD-0818,2023-06-30,East,Kolkata,Sports,Cricket Bat,Retail,12,8727,15,89015.4,20204.87,Credit Card,6,Jun,Q2,2023,6,22.7
+ORD-0819,2023-05-20,East,Kolkata,Electronics,Headphones,Corporate,14,30419,20,340692.8,57570.75,Credit Card,5,May,Q2,2023,5,16.9
+ORD-0820,2023-09-23,West,Mumbai,Electronics,Mobile Phone,Retail,4,33780,20,108096.0,18002.8,Debit Card,9,Sep,Q3,2023,9,16.65
+ORD-0821,2023-02-21,East,Patna,Sports,Gym Dumbbells,Retail,13,14001,10,163811.7,36659.9,Cash on Delivery,2,Feb,Q1,2023,2,22.38
+ORD-0822,2023-06-27,East,Bhubaneswar,Electronics,Laptop,Corporate,6,70960,5,404472.0,57660.78,Online,6,Jun,Q2,2023,6,14.26
+ORD-0823,2023-03-27,South,Hyderabad,Food,Tea,Retail,1,71,10,63.9,20.47,Online,3,Mar,Q1,2023,3,32.03
+ORD-0824,2023-11-01,East,Guwahati,Sports,Cricket Bat,Wholesale,16,13917,0,222672.0,53845.8,Cash on Delivery,11,Nov,Q4,2023,11,24.18
+ORD-0825,2023-09-26,Central,Nagpur,Clothing,T-Shirt,Wholesale,4,3049,10,10976.4,3813.73,Credit Card,9,Sep,Q3,2023,9,34.74
+ORD-0826,2023-05-10,East,Guwahati,Electronics,Tablet,Wholesale,10,48743,20,389944.0,86212.22,Debit Card,5,May,Q2,2023,5,22.11
+ORD-0827,2023-11-24,North,Chandigarh,Food,Tea,Corporate,5,300,15,1275.0,242.07,Online,11,Nov,Q4,2023,11,18.99
+ORD-0828,2023-04-10,West,Mumbai,Furniture,Bookshelf,Wholesale,15,19387,10,261724.5,84274.96,Debit Card,4,Apr,Q2,2023,4,32.2
+ORD-0829,2023-08-02,East,Bhubaneswar,Clothing,T-Shirt,Wholesale,19,3112,15,50258.8,12145.82,UPI,8,Aug,Q3,2023,8,24.17
+ORD-0830,2023-02-26,North,Jaipur,Clothing,Shoes,Wholesale,5,2673,5,12696.75,2233.5,Online,2,Feb,Q1,2023,2,17.59
+ORD-0831,2023-05-31,North,Jaipur,Electronics,Mobile Phone,Retail,10,21178,15,180013.0,33853.94,Online,5,May,Q2,2023,5,18.81
+ORD-0832,2023-05-09,South,Hyderabad,Furniture,Bookshelf,Retail,18,48740,5,833454.0,173369.01,UPI,5,May,Q2,2023,5,20.8
+ORD-0833,2023-04-23,North,Jaipur,Furniture,Table,Retail,13,8431,10,98642.7,24587.65,Debit Card,4,Apr,Q2,2023,4,24.93
+ORD-0834,2023-08-12,East,Patna,Clothing,Jacket,Corporate,5,4840,0,24200.0,4218.87,Credit Card,8,Aug,Q3,2023,8,17.43
+ORD-0835,2023-10-07,South,Kochi,Food,Biscuits,Wholesale,5,370,10,1665.0,361.46,Credit Card,10,Oct,Q4,2023,10,21.71
+ORD-0836,2023-08-04,West,Surat,Electronics,Smart Watch,Wholesale,1,60170,5,57161.5,14009.17,Cash on Delivery,8,Aug,Q3,2023,8,24.51
+ORD-0837,2023-11-14,Central,Indore,Electronics,Headphones,Retail,5,57814,20,231256.0,49732.8,Online,11,Nov,Q4,2023,11,21.51
+ORD-0838,2023-01-29,East,Kolkata,Furniture,Bookshelf,Corporate,4,33553,0,134212.0,17495.97,Debit Card,1,Jan,Q1,2023,1,13.04
+ORD-0839,2023-01-28,South,Bangalore,Sports,Gym Dumbbells,Corporate,5,5593,0,27965.0,8428.77,Cash on Delivery,1,Jan,Q1,2023,1,30.14
+ORD-0840,2023-02-28,North,Delhi,Clothing,Saree,Corporate,4,1093,15,3716.2,394.53,Credit Card,2,Feb,Q1,2023,2,10.62
+ORD-0841,2023-07-20,North,Delhi,Furniture,Bed,Corporate,16,37829,20,484211.2,130896.87,Debit Card,7,Jul,Q3,2023,7,27.03
+ORD-0842,2023-03-05,West,Pune,Electronics,Mobile Phone,Wholesale,5,36546,20,146184.0,21940.43,UPI,3,Mar,Q1,2023,3,15.01
+ORD-0843,2023-05-29,North,Jaipur,Furniture,Sofa,Wholesale,13,32406,15,358086.3,49072.73,Credit Card,5,May,Q2,2023,5,13.7
+ORD-0844,2023-03-03,Central,Raipur,Electronics,Smart Watch,Corporate,10,9467,5,89936.5,19514.13,Credit Card,3,Mar,Q1,2023,3,21.7
+ORD-0845,2023-05-22,North,Chandigarh,Furniture,Bookshelf,Corporate,17,48283,20,656648.8,75968.65,Cash on Delivery,5,May,Q2,2023,5,11.57
+ORD-0846,2023-06-30,Central,Indore,Food,Tea,Wholesale,9,988,15,7558.2,1467.28,Debit Card,6,Jun,Q2,2023,6,19.41
+ORD-0847,2023-12-04,South,Hyderabad,Clothing,Jacket,Corporate,19,3607,5,65106.35,10281.99,Online,12,Dec,Q4,2023,12,15.79
+ORD-0848,2023-09-13,West,Ahmedabad,Clothing,Jeans,Retail,4,3446,0,13784.0,3487.02,Online,9,Sep,Q3,2023,9,25.3
+ORD-0849,2023-02-07,West,Ahmedabad,Sports,Cricket Bat,Corporate,6,6687,5,38115.9,13234.52,Debit Card,2,Feb,Q1,2023,2,34.72
+ORD-0850,2023-04-13,South,Hyderabad,Food,Chips,Retail,10,494,20,3952.0,1194.17,Online,4,Apr,Q2,2023,4,30.22
+ORD-0851,2023-10-26,North,Delhi,Clothing,T-Shirt,Corporate,5,3245,0,16225.0,3004.51,Debit Card,10,Oct,Q4,2023,10,18.52
+ORD-0852,2023-09-12,South,Bangalore,Sports,Gym Dumbbells,Wholesale,17,9653,5,155895.95,46830.98,Credit Card,9,Sep,Q3,2023,9,30.04
+ORD-0853,2023-11-17,West,Mumbai,Sports,Cricket Bat,Corporate,5,8670,5,41182.5,4648.26,UPI,11,Nov,Q4,2023,11,11.29
+ORD-0854,2023-01-12,South,Hyderabad,Furniture,Bed,Corporate,12,20878,20,200428.8,32138.68,Debit Card,1,Jan,Q1,2023,1,16.03
+ORD-0855,2023-09-14,East,Guwahati,Sports,Cricket Bat,Wholesale,18,991,0,17838.0,3291.31,Cash on Delivery,9,Sep,Q3,2023,9,18.45
+ORD-0856,2023-06-21,North,Chandigarh,Clothing,Saree,Corporate,11,2230,20,19624.0,6399.01,Online,6,Jun,Q2,2023,6,32.61
+ORD-0857,2023-06-27,North,Jaipur,Sports,Yoga Mat,Wholesale,3,12351,0,37053.0,4669.25,Debit Card,6,Jun,Q2,2023,6,12.6
+ORD-0858,2023-04-26,East,Guwahati,Food,Coffee,Wholesale,8,842,5,6399.2,1494.51,Online,4,Apr,Q2,2023,4,23.35
+ORD-0859,2023-10-10,West,Mumbai,Food,Chips,Corporate,5,191,15,811.75,105.12,UPI,10,Oct,Q4,2023,10,12.95
+ORD-0860,2023-06-30,South,Hyderabad,Food,Biscuits,Corporate,8,60,15,408.0,117.04,Debit Card,6,Jun,Q2,2023,6,28.69
+ORD-0861,2023-01-24,North,Chandigarh,Electronics,Laptop,Corporate,2,21608,10,38894.4,7289.47,Cash on Delivery,1,Jan,Q1,2023,1,18.74
+ORD-0862,2023-05-30,South,Kochi,Food,Biscuits,Retail,3,260,10,702.0,227.74,Credit Card,5,May,Q2,2023,5,32.44
+ORD-0863,2023-06-04,East,Bhubaneswar,Clothing,Saree,Corporate,9,4735,10,38353.5,12468.97,Debit Card,6,Jun,Q2,2023,6,32.51
+ORD-0864,2023-09-06,East,Kolkata,Clothing,Jeans,Retail,17,2798,10,42809.4,12039.19,Online,9,Sep,Q3,2023,9,28.12
+ORD-0865,2023-05-01,West,Surat,Electronics,Laptop,Retail,16,9424,10,135705.6,41633.76,Online,5,May,Q2,2023,5,30.68
+ORD-0866,2023-05-23,Central,Raipur,Food,Biscuits,Wholesale,13,279,15,3082.95,450.44,Debit Card,5,May,Q2,2023,5,14.61
+ORD-0867,2023-01-27,East,Kolkata,Sports,Badminton Set,Corporate,1,12906,0,12906.0,2390.66,Credit Card,1,Jan,Q1,2023,1,18.52
+ORD-0868,2023-08-07,North,Delhi,Sports,Gym Dumbbells,Wholesale,10,12283,20,98264.0,28717.96,Cash on Delivery,8,Aug,Q3,2023,8,29.23
+ORD-0869,2023-07-15,West,Pune,Clothing,T-Shirt,Wholesale,9,1000,10,8100.0,1493.5,Online,7,Jul,Q3,2023,7,18.44
+ORD-0870,2023-11-12,East,Bhubaneswar,Furniture,Sofa,Retail,20,22112,10,398016.0,122986.92,Credit Card,11,Nov,Q4,2023,11,30.9
+ORD-0871,2023-08-25,North,Jaipur,Electronics,Headphones,Corporate,2,52018,5,98834.2,19979.6,Online,8,Aug,Q3,2023,8,20.22
+ORD-0872,2023-05-22,Central,Indore,Electronics,Headphones,Retail,6,38817,5,221256.9,34705.19,Cash on Delivery,5,May,Q2,2023,5,15.69
+ORD-0873,2023-11-13,North,Chandigarh,Electronics,Laptop,Retail,6,71416,20,342796.8,95756.66,UPI,11,Nov,Q4,2023,11,27.93
+ORD-0874,2023-05-12,North,Lucknow,Sports,Cricket Bat,Retail,20,8805,15,149685.0,19203.93,Cash on Delivery,5,May,Q2,2023,5,12.83
+ORD-0875,2023-04-15,East,Bhubaneswar,Food,Biscuits,Wholesale,14,384,10,4838.4,889.04,UPI,4,Apr,Q2,2023,4,18.37
+ORD-0876,2023-08-29,East,Kolkata,Clothing,Jacket,Wholesale,2,1529,20,2446.4,373.98,Debit Card,8,Aug,Q3,2023,8,15.29
+ORD-0877,2023-09-18,Central,Indore,Clothing,Shoes,Retail,19,1529,0,29051.0,9842.33,Debit Card,9,Sep,Q3,2023,9,33.88
+ORD-0878,2023-09-15,Central,Raipur,Sports,Cricket Bat,Retail,17,9025,15,130411.25,23374.24,Debit Card,9,Sep,Q3,2023,9,17.92
+ORD-0879,2023-05-31,South,Hyderabad,Clothing,Jacket,Wholesale,8,2878,15,19570.4,5542.33,UPI,5,May,Q2,2023,5,28.32
+ORD-0880,2023-02-10,East,Kolkata,Furniture,Bed,Retail,20,29449,5,559531.0,185444.93,Credit Card,2,Feb,Q1,2023,2,33.14
+ORD-0881,2023-12-12,Central,Nagpur,Sports,Badminton Set,Retail,10,7192,15,61132.0,13831.51,Debit Card,12,Dec,Q4,2023,12,22.63
+ORD-0882,2023-09-11,South,Bangalore,Food,Biscuits,Retail,6,833,15,4248.3,1213.8,Online,9,Sep,Q3,2023,9,28.57
+ORD-0883,2023-08-09,North,Chandigarh,Electronics,Mobile Phone,Retail,17,74377,15,1074747.65,294730.39,UPI,8,Aug,Q3,2023,8,27.42
+ORD-0884,2023-03-02,East,Bhubaneswar,Sports,Yoga Mat,Corporate,20,6315,15,107355.0,35176.86,Credit Card,3,Mar,Q1,2023,3,32.77
+ORD-0885,2023-08-12,East,Guwahati,Clothing,Jeans,Corporate,19,986,20,14987.2,3720.75,Credit Card,8,Aug,Q3,2023,8,24.83
+ORD-0886,2023-07-14,East,Guwahati,Clothing,Saree,Corporate,19,1093,10,18690.3,2094.66,Debit Card,7,Jul,Q3,2023,7,11.21
+ORD-0887,2023-10-24,Central,Raipur,Furniture,Sofa,Wholesale,13,11384,5,140592.4,29191.82,Debit Card,10,Oct,Q4,2023,10,20.76
+ORD-0888,2023-11-12,East,Kolkata,Furniture,Sofa,Wholesale,6,19946,5,113692.2,36533.54,UPI,11,Nov,Q4,2023,11,32.13
+ORD-0889,2023-11-07,North,Chandigarh,Furniture,Table,Retail,4,35338,0,141352.0,35281.16,Debit Card,11,Nov,Q4,2023,11,24.96
+ORD-0890,2023-10-03,South,Chennai,Food,Biscuits,Wholesale,12,486,15,4957.2,1141.26,UPI,10,Oct,Q4,2023,10,23.02
+ORD-0891,2023-02-26,North,Jaipur,Food,Chips,Retail,9,799,0,7191.0,2460.11,Cash on Delivery,2,Feb,Q1,2023,2,34.21
+ORD-0892,2023-02-08,East,Patna,Sports,Badminton Set,Retail,9,1713,10,13875.3,4482.67,Credit Card,2,Feb,Q1,2023,2,32.31
+ORD-0893,2023-02-21,Central,Indore,Clothing,Saree,Wholesale,2,2314,5,4396.6,1179.77,Credit Card,2,Feb,Q1,2023,2,26.83
+ORD-0894,2023-03-19,West,Pune,Food,Coffee,Retail,5,927,5,4403.25,443.85,Credit Card,3,Mar,Q1,2023,3,10.08
+ORD-0895,2023-10-13,Central,Nagpur,Clothing,T-Shirt,Corporate,14,3415,10,43029.0,9511.92,Cash on Delivery,10,Oct,Q4,2023,10,22.11
+ORD-0896,2023-06-03,South,Hyderabad,Food,Chips,Wholesale,13,352,5,4347.2,556.84,Credit Card,6,Jun,Q2,2023,6,12.81
+ORD-0897,2023-08-17,East,Patna,Food,Biscuits,Wholesale,6,166,15,846.6,233.83,Credit Card,8,Aug,Q3,2023,8,27.62
+ORD-0898,2023-11-04,West,Pune,Electronics,Tablet,Wholesale,9,71517,10,579287.7,95814.95,Credit Card,11,Nov,Q4,2023,11,16.54
+ORD-0899,2023-07-20,West,Surat,Food,Coffee,Wholesale,2,274,0,548.0,97.07,Cash on Delivery,7,Jul,Q3,2023,7,17.71
+ORD-0900,2023-10-21,South,Bangalore,Electronics,Smart Watch,Retail,20,48212,0,964240.0,289853.65,UPI,10,Oct,Q4,2023,10,30.06
+ORD-0901,2023-06-30,Central,Bhopal,Electronics,Smart Watch,Corporate,7,52460,20,293776.0,58426.63,Cash on Delivery,6,Jun,Q2,2023,6,19.89
+ORD-0902,2023-05-29,South,Hyderabad,Furniture,Bed,Corporate,7,2893,0,20251.0,5848.09,Online,5,May,Q2,2023,5,28.88
+ORD-0903,2023-09-14,West,Surat,Electronics,Mobile Phone,Corporate,10,44513,5,422873.5,45858.31,Online,9,Sep,Q3,2023,9,10.84
+ORD-0904,2023-07-13,West,Pune,Furniture,Chair,Corporate,3,49324,15,125776.2,13211.35,Debit Card,7,Jul,Q3,2023,7,10.5
+ORD-0905,2023-11-06,South,Chennai,Sports,Gym Dumbbells,Wholesale,7,12681,0,88767.0,15582.03,Cash on Delivery,11,Nov,Q4,2023,11,17.55
+ORD-0906,2023-02-21,East,Guwahati,Food,Coffee,Corporate,14,624,15,7425.6,1270.56,Debit Card,2,Feb,Q1,2023,2,17.11
+ORD-0907,2023-09-17,South,Kochi,Electronics,Headphones,Retail,13,53855,5,665109.25,162599.17,Credit Card,9,Sep,Q3,2023,9,24.45
+ORD-0908,2023-04-29,West,Ahmedabad,Food,Juice,Retail,4,879,0,3516.0,435.45,Cash on Delivery,4,Apr,Q2,2023,4,12.38
+ORD-0909,2023-09-08,Central,Nagpur,Electronics,Mobile Phone,Wholesale,13,67064,5,828240.4,95026.7,UPI,9,Sep,Q3,2023,9,11.47
+ORD-0910,2023-07-30,East,Bhubaneswar,Clothing,T-Shirt,Wholesale,11,3630,5,37933.5,10953.66,Debit Card,7,Jul,Q3,2023,7,28.88
+ORD-0911,2023-09-13,East,Patna,Furniture,Bed,Wholesale,16,7336,15,99769.6,27418.07,Cash on Delivery,9,Sep,Q3,2023,9,27.48
+ORD-0912,2023-01-07,South,Chennai,Clothing,Jeans,Corporate,15,619,20,7428.0,1647.52,Debit Card,1,Jan,Q1,2023,1,22.18
+ORD-0913,2023-08-03,West,Mumbai,Furniture,Chair,Retail,14,36241,10,456636.6,110027.77,Cash on Delivery,8,Aug,Q3,2023,8,24.1
+ORD-0914,2023-05-29,Central,Nagpur,Sports,Badminton Set,Corporate,17,5909,5,95430.35,13461.36,Credit Card,5,May,Q2,2023,5,14.11
+ORD-0915,2023-01-06,East,Guwahati,Clothing,Jeans,Corporate,16,345,5,5244.0,1434.29,Credit Card,1,Jan,Q1,2023,1,27.35
+ORD-0916,2023-06-19,North,Delhi,Sports,Gym Dumbbells,Retail,20,9661,5,183559.0,34185.91,Cash on Delivery,6,Jun,Q2,2023,6,18.62
+ORD-0917,2023-05-21,East,Guwahati,Sports,Badminton Set,Retail,12,11011,5,125525.4,14983.85,Online,5,May,Q2,2023,5,11.94
+ORD-0918,2023-04-21,East,Patna,Furniture,Bookshelf,Corporate,4,40490,15,137666.0,25129.56,Debit Card,4,Apr,Q2,2023,4,18.25
+ORD-0919,2023-05-22,Central,Raipur,Clothing,Jeans,Wholesale,1,2073,5,1969.35,267.5,Online,5,May,Q2,2023,5,13.58
+ORD-0920,2023-06-15,North,Delhi,Clothing,Saree,Wholesale,15,4164,0,62460.0,10005.67,Credit Card,6,Jun,Q2,2023,6,16.02
+ORD-0921,2023-07-17,West,Ahmedabad,Furniture,Bookshelf,Wholesale,11,41674,5,435493.3,146487.96,Cash on Delivery,7,Jul,Q3,2023,7,33.64
+ORD-0922,2023-08-12,Central,Raipur,Food,Coffee,Wholesale,4,406,0,1624.0,514.05,UPI,8,Aug,Q3,2023,8,31.65
+ORD-0923,2023-08-06,South,Bangalore,Food,Coffee,Wholesale,6,419,5,2388.3,242.18,UPI,8,Aug,Q3,2023,8,10.14
+ORD-0924,2023-02-18,East,Bhubaneswar,Sports,Cricket Bat,Corporate,20,11013,15,187221.0,37364.35,UPI,2,Feb,Q1,2023,2,19.96
+ORD-0925,2023-05-21,North,Delhi,Food,Juice,Retail,15,817,20,9804.0,2959.41,UPI,5,May,Q2,2023,5,30.19
+ORD-0926,2023-01-15,Central,Nagpur,Clothing,Jeans,Corporate,3,1278,0,3834.0,684.6,UPI,1,Jan,Q1,2023,1,17.86
+ORD-0927,2023-04-10,Central,Bhopal,Furniture,Sofa,Corporate,6,2928,15,14932.8,4620.64,Online,4,Apr,Q2,2023,4,30.94
+ORD-0928,2023-02-03,South,Bangalore,Furniture,Chair,Corporate,6,20056,20,96268.8,19476.42,Online,2,Feb,Q1,2023,2,20.23
+ORD-0929,2023-06-09,East,Bhubaneswar,Electronics,Tablet,Retail,15,79471,0,1192065.0,392788.72,Online,6,Jun,Q2,2023,6,32.95
+ORD-0930,2023-04-06,East,Kolkata,Clothing,T-Shirt,Corporate,7,4071,5,27072.15,4790.3,Cash on Delivery,4,Apr,Q2,2023,4,17.69
+ORD-0931,2023-03-09,East,Kolkata,Food,Coffee,Wholesale,6,373,5,2126.1,656.58,Cash on Delivery,3,Mar,Q1,2023,3,30.88
+ORD-0932,2023-04-01,East,Bhubaneswar,Food,Coffee,Corporate,3,422,20,1012.8,215.14,Cash on Delivery,4,Apr,Q2,2023,4,21.24
+ORD-0933,2023-01-19,Central,Raipur,Clothing,Saree,Corporate,19,3854,10,65903.4,10008.2,Debit Card,1,Jan,Q1,2023,1,15.19
+ORD-0934,2023-10-10,East,Kolkata,Sports,Football,Retail,9,2389,20,17200.8,4551.04,Credit Card,10,Oct,Q4,2023,10,26.46
+ORD-0935,2023-03-13,West,Ahmedabad,Furniture,Bookshelf,Retail,13,47959,10,561120.3,178061.58,Cash on Delivery,3,Mar,Q1,2023,3,31.73
+ORD-0936,2023-08-04,West,Ahmedabad,Furniture,Chair,Wholesale,6,12665,5,72190.5,20791.68,Debit Card,8,Aug,Q3,2023,8,28.8
+ORD-0937,2023-08-22,Central,Raipur,Food,Chips,Retail,8,395,15,2686.0,470.17,Debit Card,8,Aug,Q3,2023,8,17.5
+ORD-0938,2023-02-25,West,Surat,Furniture,Bookshelf,Corporate,13,35567,20,369896.8,126249.07,Cash on Delivery,2,Feb,Q1,2023,2,34.13
+ORD-0939,2023-10-18,South,Bangalore,Furniture,Chair,Corporate,3,24682,5,70343.7,15134.23,Cash on Delivery,10,Oct,Q4,2023,10,21.51
+ORD-0940,2023-04-13,South,Hyderabad,Furniture,Chair,Corporate,6,30609,5,174471.3,24170.29,UPI,4,Apr,Q2,2023,4,13.85
+ORD-0941,2023-01-03,West,Pune,Furniture,Chair,Corporate,16,47795,15,650012.0,200097.58,Cash on Delivery,1,Jan,Q1,2023,1,30.78
+ORD-0942,2023-02-19,West,Pune,Furniture,Table,Corporate,13,46220,15,510731.0,127291.9,Online,2,Feb,Q1,2023,2,24.92
+ORD-0943,2023-06-27,West,Mumbai,Clothing,Saree,Wholesale,6,3323,0,19938.0,5037.17,Online,6,Jun,Q2,2023,6,25.26
+ORD-0944,2023-11-27,South,Bangalore,Food,Tea,Wholesale,2,145,15,246.5,64.96,Cash on Delivery,11,Nov,Q4,2023,11,26.35
+ORD-0945,2023-05-26,East,Guwahati,Food,Biscuits,Wholesale,9,457,20,3290.4,1015.28,Online,5,May,Q2,2023,5,30.86
+ORD-0946,2023-06-27,North,Jaipur,Electronics,Mobile Phone,Corporate,11,21874,0,240614.0,53304.39,Credit Card,6,Jun,Q2,2023,6,22.15
+ORD-0947,2023-08-05,North,Lucknow,Food,Coffee,Wholesale,4,849,10,3056.4,950.67,Online,8,Aug,Q3,2023,8,31.1
+ORD-0948,2023-04-02,West,Surat,Electronics,Mobile Phone,Wholesale,1,49186,20,39348.8,11092.71,Credit Card,4,Apr,Q2,2023,4,28.19
+ORD-0949,2023-01-25,West,Ahmedabad,Electronics,Laptop,Wholesale,16,65325,10,940680.0,153407.69,UPI,1,Jan,Q1,2023,1,16.31
+ORD-0950,2023-01-13,Central,Indore,Clothing,Jacket,Wholesale,12,443,0,5316.0,1323.39,Online,1,Jan,Q1,2023,1,24.89
+ORD-0951,2023-09-30,West,Pune,Clothing,T-Shirt,Wholesale,18,1332,15,20379.6,4234.37,UPI,9,Sep,Q3,2023,9,20.78
+ORD-0952,2023-08-23,Central,Nagpur,Sports,Yoga Mat,Corporate,15,1127,5,16059.75,4052.49,Online,8,Aug,Q3,2023,8,25.23
+ORD-0953,2023-07-15,Central,Bhopal,Furniture,Sofa,Wholesale,14,14054,0,196756.0,60839.58,Online,7,Jul,Q3,2023,7,30.92
+ORD-0954,2023-04-09,Central,Indore,Furniture,Bookshelf,Retail,17,47498,10,726719.4,176835.54,Credit Card,4,Apr,Q2,2023,4,24.33
+ORD-0955,2023-05-21,South,Hyderabad,Sports,Cricket Bat,Retail,20,4967,0,99340.0,20046.38,Credit Card,5,May,Q2,2023,5,20.18
+ORD-0956,2023-12-03,South,Hyderabad,Furniture,Bed,Corporate,20,16504,10,297072.0,46124.71,UPI,12,Dec,Q4,2023,12,15.53
+ORD-0957,2023-12-31,Central,Raipur,Sports,Gym Dumbbells,Wholesale,20,9636,0,192720.0,35795.37,UPI,12,Dec,Q4,2023,12,18.57
+ORD-0958,2023-08-16,South,Kochi,Food,Tea,Corporate,18,462,20,6652.8,2274.8,Credit Card,8,Aug,Q3,2023,8,34.19
+ORD-0959,2023-10-15,East,Kolkata,Clothing,Saree,Corporate,12,2690,15,27438.0,2946.6,Debit Card,10,Oct,Q4,2023,10,10.74
+ORD-0960,2023-03-27,Central,Indore,Sports,Gym Dumbbells,Corporate,14,8540,5,113582.0,22014.59,Cash on Delivery,3,Mar,Q1,2023,3,19.38
+ORD-0961,2023-07-13,Central,Bhopal,Electronics,Headphones,Corporate,7,32696,5,217428.4,63427.92,Credit Card,7,Jul,Q3,2023,7,29.17
+ORD-0962,2023-10-09,West,Ahmedabad,Clothing,Shoes,Corporate,20,2916,10,52488.0,11840.04,Credit Card,10,Oct,Q4,2023,10,22.56
+ORD-0963,2023-04-26,West,Surat,Food,Coffee,Wholesale,15,345,20,4140.0,1272.91,Cash on Delivery,4,Apr,Q2,2023,4,30.75
+ORD-0964,2023-12-16,North,Jaipur,Sports,Gym Dumbbells,Corporate,14,10639,5,141498.7,19051.81,Debit Card,12,Dec,Q4,2023,12,13.46
+ORD-0965,2023-02-11,Central,Raipur,Electronics,Tablet,Retail,20,37760,0,755200.0,255228.54,Debit Card,2,Feb,Q1,2023,2,33.8
+ORD-0966,2023-12-01,West,Pune,Clothing,Shoes,Retail,12,1735,10,18738.0,2495.2,Online,12,Dec,Q4,2023,12,13.32
+ORD-0967,2023-04-16,Central,Raipur,Food,Tea,Wholesale,20,522,0,10440.0,3141.62,Cash on Delivery,4,Apr,Q2,2023,4,30.09
+ORD-0968,2023-05-06,West,Mumbai,Electronics,Laptop,Corporate,14,73126,15,870199.4,295340.2,Debit Card,5,May,Q2,2023,5,33.94
+ORD-0969,2023-03-03,Central,Bhopal,Food,Chips,Corporate,2,837,10,1506.6,301.11,Credit Card,3,Mar,Q1,2023,3,19.99
+ORD-0970,2023-08-08,North,Delhi,Clothing,Jacket,Retail,19,1684,10,28796.4,3901.55,Credit Card,8,Aug,Q3,2023,8,13.55
+ORD-0971,2023-04-18,East,Kolkata,Furniture,Chair,Wholesale,15,19039,15,242747.25,44341.5,UPI,4,Apr,Q2,2023,4,18.27
+ORD-0972,2023-10-18,East,Kolkata,Clothing,Jeans,Wholesale,17,512,20,6963.2,1327.75,UPI,10,Oct,Q4,2023,10,19.07
+ORD-0973,2023-03-23,Central,Indore,Food,Chips,Retail,10,672,15,5712.0,938.63,Online,3,Mar,Q1,2023,3,16.43
+ORD-0974,2023-04-19,Central,Indore,Clothing,Saree,Corporate,1,3283,20,2626.4,529.12,Cash on Delivery,4,Apr,Q2,2023,4,20.15
+ORD-0975,2023-06-26,South,Hyderabad,Sports,Badminton Set,Retail,13,3373,15,37271.65,12086.58,Online,6,Jun,Q2,2023,6,32.43
+ORD-0976,2023-06-25,South,Hyderabad,Clothing,Jeans,Corporate,5,1279,15,5435.75,1167.76,Online,6,Jun,Q2,2023,6,21.48
+ORD-0977,2023-09-26,South,Bangalore,Furniture,Chair,Corporate,13,35254,20,366641.6,124809.95,Debit Card,9,Sep,Q3,2023,9,34.04
+ORD-0978,2023-02-10,North,Jaipur,Sports,Yoga Mat,Corporate,8,11162,5,84831.2,13325.71,Credit Card,2,Feb,Q1,2023,2,15.71
+ORD-0979,2023-04-01,North,Lucknow,Sports,Badminton Set,Retail,3,5460,0,16380.0,2488.66,Debit Card,4,Apr,Q2,2023,4,15.19
+ORD-0980,2023-10-25,West,Surat,Electronics,Smart Watch,Retail,2,46793,15,79548.1,9613.11,Online,10,Oct,Q4,2023,10,12.08
+ORD-0981,2023-10-05,Central,Nagpur,Sports,Gym Dumbbells,Wholesale,10,14608,0,146080.0,40901.72,Cash on Delivery,10,Oct,Q4,2023,10,28.0
+ORD-0982,2023-10-29,Central,Raipur,Electronics,Tablet,Wholesale,14,40486,20,453443.2,100129.29,UPI,10,Oct,Q4,2023,10,22.08
+ORD-0983,2023-05-16,Central,Nagpur,Furniture,Sofa,Wholesale,18,43020,5,735642.0,163235.36,Debit Card,5,May,Q2,2023,5,22.19
+ORD-0984,2023-08-29,West,Pune,Clothing,T-Shirt,Retail,14,1074,20,12028.8,3676.48,Online,8,Aug,Q3,2023,8,30.56
+ORD-0985,2023-04-29,South,Hyderabad,Sports,Badminton Set,Corporate,11,5416,20,47660.8,7271.75,Cash on Delivery,4,Apr,Q2,2023,4,15.26
+ORD-0986,2023-06-15,South,Bangalore,Food,Tea,Corporate,6,535,20,2568.0,763.18,UPI,6,Jun,Q2,2023,6,29.72
+ORD-0987,2023-04-28,East,Guwahati,Furniture,Sofa,Wholesale,5,49625,10,223312.5,47437.6,Debit Card,4,Apr,Q2,2023,4,21.24
+ORD-0988,2023-07-21,West,Mumbai,Food,Biscuits,Retail,14,835,0,11690.0,3561.16,Cash on Delivery,7,Jul,Q3,2023,7,30.46
+ORD-0989,2023-12-05,East,Bhubaneswar,Furniture,Chair,Corporate,11,23344,5,243944.8,73029.43,Debit Card,12,Dec,Q4,2023,12,29.94
+ORD-0990,2023-08-14,East,Kolkata,Electronics,Mobile Phone,Wholesale,6,47661,0,285966.0,84447.76,Credit Card,8,Aug,Q3,2023,8,29.53
+ORD-0991,2023-05-08,East,Guwahati,Electronics,Laptop,Retail,2,49917,10,89850.6,11479.11,Online,5,May,Q2,2023,5,12.78
+ORD-0992,2023-06-16,West,Pune,Clothing,Saree,Corporate,10,4902,10,44118.0,10728.76,UPI,6,Jun,Q2,2023,6,24.32
+ORD-0993,2023-10-13,Central,Indore,Electronics,Mobile Phone,Wholesale,3,46151,5,131530.35,19208.04,Cash on Delivery,10,Oct,Q4,2023,10,14.6
+ORD-0994,2023-08-24,East,Bhubaneswar,Clothing,Jacket,Wholesale,9,1449,15,11084.85,2206.74,Online,8,Aug,Q3,2023,8,19.91
+ORD-0995,2023-09-28,North,Lucknow,Electronics,Smart Watch,Wholesale,14,9205,15,109539.5,18694.19,Online,9,Sep,Q3,2023,9,17.07
+ORD-0996,2023-02-08,Central,Bhopal,Sports,Cricket Bat,Retail,18,8175,20,117720.0,30906.62,Online,2,Feb,Q1,2023,2,26.25
+ORD-0997,2023-12-17,West,Ahmedabad,Food,Chips,Corporate,5,713,10,3208.5,685.05,Credit Card,12,Dec,Q4,2023,12,21.35
+ORD-0998,2023-01-11,West,Ahmedabad,Electronics,Smart Watch,Retail,13,7473,5,92291.55,15201.64,Debit Card,1,Jan,Q1,2023,1,16.47
+ORD-0999,2023-12-12,East,Guwahati,Clothing,Saree,Corporate,12,1847,5,21055.8,2636.69,Debit Card,12,Dec,Q4,2023,12,12.52
+ORD-1000,2023-01-21,South,Hyderabad,Electronics,Tablet,Retail,11,35160,15,328746.0,114321.72,Cash on Delivery,1,Jan,Q1,2023,1,34.78
