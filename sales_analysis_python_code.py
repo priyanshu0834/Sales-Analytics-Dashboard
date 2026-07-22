@@ -62,8 +62,10 @@ CHARTS_DIR = os.path.join(BASE_DIR, 'charts')
 os.makedirs(CHARTS_DIR, exist_ok=True)
 OUTPUT = os.path.join(CHARTS_DIR, '')  # trailing slash-equivalent, chart filenames isi se concat honge
 
-# Cleaned CSV/Excel root folder mein hi save honge (Power BI import ke liye)
-DATA_OUTPUT = os.path.join(BASE_DIR, '')
+# Cleaned CSV/Excel ek alag "data" subfolder mein rahenge (input CSV bhi yahin se padhi jayegi)
+DATA_DIR = os.path.join(BASE_DIR, 'data')
+os.makedirs(DATA_DIR, exist_ok=True)
+DATA_OUTPUT = os.path.join(DATA_DIR, '')
 
 # ============================================================
 # STEP 1: LOAD DATA
@@ -72,7 +74,7 @@ print("=" * 55)
 print("   SALES DATA ANALYSIS - INTERNSHIP PROJECT")
 print("=" * 55)
 
-df = pd.read_csv(os.path.join(BASE_DIR, 'cleaned_sales_data.csv'))
+df = pd.read_csv(os.path.join(DATA_DIR, 'cleaned_sales_data.csv'))
 df['Order_Date'] = pd.to_datetime(df['Order_Date'])
 df['Month'] = df['Order_Date'].dt.month
 df['Month_Name'] = df['Order_Date'].dt.strftime('%b')
